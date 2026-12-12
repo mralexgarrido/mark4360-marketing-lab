@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The E-Commerce Conversion Lab | MARK 4360</title><meta name="description" content="Run a Friday pickup shop. Two classmates will try to order from your storefront. What they think happened to their money matters as much as the last click.">
-<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#303033">
+<title>The E-Commerce Conversion Lab | MARK 4360</title><meta name="description" content="Run a Friday pickup shop. Two classmates will try to order from your storefront. What they think happened to their money matters as much as the last click.">
+<style>:root{--ink:#303033;--brand:#cb4900;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#cb4900;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
 button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
@@ -80,29 +80,120 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
 @media print{
  body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
  .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
- main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
  .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
  h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
  body.sheet main{display:none}body.sheet #handouts{display:block}
  .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
  .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
- .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:19pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
 }
+:root{--ink:#303033;--slate:#515156;--line:#d4d4d7;--brand:#cb4900;--orange:#cb4900;--tint:#fff3ea;--fog:#f6f6f6;--green:#414146;--oncream:#943400}
+header{background:#303033;border-top:4px solid var(--brand)}.brand b{letter-spacing:.055em}.brand span{color:white}
+.brand{gap:14px}.brand span{border-color:#929296;letter-spacing:.02em}
+.rail .stamp,.stamp,.note.warn,.choice.chosen{color:var(--oncream);background:var(--tint)}.note{color:#303033;background:#f6f6f6;border-left-color:#646469}.note.good{background:#f3f5f3;border-color:#4b6351}.note.warn,.paper,.cue{border-left:4px solid var(--brand)}
+.note.warn,.note.good{color:#303033}.rail .eyebrow,.hero .eyebrow,li[aria-current=step],.hero aside span,.paper .eyebrow,.builders a:hover,.quiet:hover,.handhead{color:var(--oncream)}
+.rail .done span{background:#f1f1f2;color:#333;border-color:#a0a0a4}
+.rail li[aria-current=step] span{background:var(--brand);color:white}.metrics>div,th{background:#f2f2f3}.metrics span,.lead,.choice span span{color:#46464b}
+button:focus-visible,summary:focus-visible,a:focus-visible,select:focus,input:focus,textarea:focus{outline:3px solid #8b3300;outline-offset:3px}header a:focus-visible,header button:focus-visible{outline-color:white}
+.workspace{margin-top:28px;gap:3.4%}.work{padding:clamp(18px,2.5vw,34px)}.activity{margin-bottom:17px}.paper{padding:16px 19px;margin:18px 0;background:#fff6ef}.paper h3{font-size:20px}
+.purpose{margin:12px 0}.purpose>div{display:grid;grid-template-columns:8em 1fr;gap:8px;border-top:1px solid #e6e6e6;padding:9px 0}.purpose dt,.vocab dt{font-weight:700}.purpose dd,.vocab dd{margin:0}
+.cue{background:#fff6ef;padding:13px 17px 6px;border-radius:0 10px 10px 0;margin:14px 0 17px}
+.cue>div>b{font-size:14px;color:var(--oncream)}.cue>div>p{margin:2px 0 5px;font-weight:550;line-height:1.4}
+.toolrow{display:flex;align-items:flex-start;gap:0 18px;flex-wrap:wrap}.tutor{font-size:15px;max-width:100%}
+.tutor summary{font-weight:650;cursor:pointer;color:#853000;padding:10px 2px;min-height:44px}
+.tutor summary:hover{text-decoration:underline}.toolrow .tutor[open]{flex:1 0 100%}.tutor[open]>summary{border-bottom:1px solid #e9d7cb}
+.tutor>dl{margin:0 0 10px}.vocab dl>div{padding:9px 0;border-bottom:1px solid #dedede}
+.tutor[open] .purpose>div{border-color:#e2d7cf}.tutor[open] .purpose>div:first-child{border:0}
+.showhow{line-height:1.5;padding:2px 0}.showhow>p{margin:10px 0}.finish p{margin:3px 0 9px}.finish p:last-child{margin-bottom:0}
+.tip{font-size:15px;color:var(--slate);margin:15px 0 4px}.autosave{font-size:13px}.actions+.tip{margin-top:16px}.quiet{color:#923300}
+label select{color:#303033}.choice b{text-wrap:pretty}.rail p{font-size:15px}.scroll:focus-visible{outline-color:#893100}
+.rail .eyebrow{letter-spacing:.045em}.shelf+div h2{color:var(--ink)}.tile .foot{color:#a73a00}
+@media(max-width:610px){.purpose>div{display:block;padding:8px 0}.purpose dt{font-size:14px;margin-bottom:2px}.cue{padding:13px 12px 8px}.toolrow{gap:0 10px}.toolrow .tutor{width:100%}.tutor summary{padding:10px 0}.rail .eyebrow{font-size:11px}.workspace{margin-top:15px}.paper{padding:14px}.brand span{display:none}.actions{margin-top:16px}}
+@media print{.cue,.tutor,.tip,.autosave{display:none!important}.work{padding:0}.workspace{margin:0}.record>div{font-size:10pt;padding:4.6pt 0}.note.finish{margin:7pt 0 0;font-size:10pt;line-height:1.24}.finish p{margin:2pt 0 5pt}.rail p{font-size:10pt}.rail:before{content:'MARK 4360   /   2027   /   ';color:#863000}}
 </style></head><body>
 <a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
-<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<header><div class="wrap"><div class="brand"><b>MARK 4360</b><span>Marketing Lab</span></div><nav id="tools"></nav></div></header>
 <main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
-<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<footer class="wrap"><strong>MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
 <div id="handouts"></div>
 <script>const labs={checkout:(()=>{const lab = {
   title:'The E-Commerce Conversion Lab',
   module:'03',
   scenario:'Boxed Tamales · Edinburg',
   hook:'I saved the bean box. Can you actually order it?',
-  intro:'Run a Friday pickup shop. Two classmates will try to order from your storefront. What they think happened to their money matters as much as the last click.',
+  intro:'A shop in Edinburg sells boxes of tamales for Friday pickup. The seller sees the catalog. A shopper sees only what the seller makes available.',
+  role:'You run the store. Choose an observer and invite two new shoppers from another table. The seller can also observe.',
+  goal:'Find where a shopper gets stuck, change the store and watch a second person try the same task.',
+  deliver:'Keep your sketch, one quote per shopper, the change you made and two calculations with their starting counts.',
+  terms:[
+    ['Catalog','The seller’s list of products, including items shoppers may never see.'],
+    ['Storefront','The pages a customer can visit. A product has to be in a category the customer can reach.'],
+    ['Draft','A saved item that the seller can edit before publishing it.'],
+    ['Checkout','The screens a shopper uses to check the item, total and terms and then place the order.'],
+    ['Confirmation','The message shown after the final action. It tells the customer what happened and what comes next.'],
+    ['Conversion','The action the business wants someone to complete, such as joining a waiting list. Decide which action you are counting.'],
+    ['Funnel','Counts at successive steps of one process. Each later group comes from the group just before it.'],
+    ['Conversion rate','The percentage of a starting group that completes an action. Divide completions by the starting count and multiply by 100.']
+  ],
+  guide(s){
+    if(s.step===0)return [
+      'Seller, keep both shoppers away from the screen. Pick the store settings and save the first version.',
+      'You can try the draft as supplied. Changing a label only changes the words someone sees. A button saying “Email me a ticket” would still need a system to send the ticket.',
+      'Point to where the shopper will see the item, the total and the last button. Save even if you expect trouble. A failed visit is useful.'
+    ]
+    if(s.step===2)return [
+      'Seller, choose one goal on screen. On paper, connect a shopper’s exact words to the setting you will change.',
+      'Try “I heard ___. I changed ___ because ___. I expect the next person to ___.” A goal describes the improvement. It does not change the store for you.',
+      'Change at least one store setting, even if the first visit went well. Save to lock this version before shopper 2 looks.'
+    ]
+    if(s.step===4)return [
+      'Team, compare the visits on paper. Did shopper 2 understand the part you changed? Cite what each person did or said.',
+      'A shopper can finish and still misunderstand. Compare the recorded action with the shopper’s own memory. If neither reached a screen, you have no evidence about that screen yet.',
+      'Write another possible reason for the difference. The two people may have different experience ordering online.'
+    ]
+    if(s.step===5)return [
+      'Write both fractions on paper. Enter the two percentages as numbers, choose a follow-up and compare your work.',
+      'Imagine 80 people saw a club page, 40 opened the form and 8 joined. From the form, 8 ÷ 40 × 100 = 20%. From the page, 8 ÷ 80 × 100 = 10%.',
+      'Use 5 reservations for both. Start with the 20 carts for the first field and all 100 product visits for the second. Enter 10 for 10%.'
+    ]
+    const n=s.runs.length+1
+    return ({
+      handoff:[
+        'Seller, pass the device to shopper '+n+'. Only the shopper should press “Enter Boxed Tamales.”',
+        'Choose someone who has not seen the shop settings'+(n===2?' or watched the first visit':'')+'. Ask a nearby table for help if needed.',
+        'Observer, write one exact quote and the screen where you heard it. Keep the seller’s instructions out of view.'
+      ],
+      home:[
+        'Shopper '+n+', use the store yourself. Say what you expect to find before choosing your next step.',
+        'Describe what you’re looking at in your own words. The observer will write down what you say.',
+        'If you would quit in real life, select “I would leave the shop.” That ends your visit and opens three questions.'
+      ],
+      shelf:[
+        'Shopper '+n+', choose a box to inspect, or leave if you would stop here.',
+        'Selecting an available box opens a review screen. You can still change your mind there.',
+        'Use only the choices you can see. Nobody at the table should point you to an answer.'
+      ],
+      review:[
+        'Shopper '+n+', read the review. Say what you expect the main button to do before you decide.',
+        'The first button uses the seller’s own wording. You can also change flavors or end this visit.',
+        'Make the choice you would make as a customer. The observer should stay silent.'
+      ],
+      receipt:[
+        'Shopper '+n+', read the last screen aloud. Select “Finish visit” when you are ready to answer from memory.',
+        'Say what you think happened and what you would do next. It is fine to have unanswered questions.',
+        'Keep the device. You will need it for three short questions.'
+      ],
+      recall:[
+        'Shopper '+n+', choose one answer in each menu from memory. Save your answers, then give the device back to the seller.',
+        'Report what you understood at the time. Pick the closest description of what helped or held you up. Avoid checking with the seller.',
+        'Your answers will appear next to what the store recorded. After saving, the visit is final.'
+      ]
+    })[s.screen]
+  },
   minutes:25,
-  predict:'Sketch a product, a review screen and a confirmation. Circle the first point where a shopper might hesitate and write what you expect them to say.',
-  stages:['Set up','Shop 1','Revise','Shop 2','Compare','Funnel'],
+  predict:'Draw three boxes for the item, the order review and the final message. Circle a likely pause and predict the shopper’s words.',
+  stages:['Set up','Visit 1','Revise','Visit 2','Compare','Funnel'],
   debrief:'On paper, adapt your confirmation for a digital download on your blog. What would the reader have in hand, what still has to happen and how would you test that?',
   init:()=>({
     config:{listing:'draft', details:'none', cta:'Buy now', receipt:'short'},
@@ -137,28 +228,28 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     }
     if(r.item!=='Bean')g.push('The shopper reserved a different flavor.')
     if(r.paid!=='due')g.push('No charge yet. The shopper owes $4 at pickup.')
-    if(r.place!=='stall')g.push('The pickup plan needs a second look.')
+    if(r.place!=='stall')g.push('The shopper missed the pickup details. Check whether the store shows '+this.pickup)
     return g.join(' ') || 'The shopper reserved the right box and recalled both terms.'
   },
   editor(s){
     const c=s.config
     return heading(s.step?'What did the shopper think happened?':'Three products in the editor. How many in the shop?',
-      s.step?'Take back the device. Write down one clue you observed. Revise at least one setting, then hand the store to a different shopper.':'Seller only. Use the current draft to test it as is, or change the settings. Do the sketch on paper first.')+
+      s.step?'The first visit is saved. Compare what the shop recorded with what the shopper remembers.':'The task will be to order one box of bean tamales. Both shoppers will get the same task, one at a time.')+
       (s.step?this.observation(s.runs[0],'First visit')+this.ask('focus','What should improve on the next visit?',this.focusOptions):'')+
-      note('Each box holds three tamales for $4 total. Buyers reserve one box, show code T6 at '+this.pickup+' and pay there. No online payment.','info')+
+      note('<strong>Shop rules</strong> · One box contains three tamales for $4 total. Buyers reserve one box online, show code T6 at '+this.pickup+' and pay there. You control the words on screen. The price and payment rules stay fixed.','info')+
       grid(
-        panel('Catalog', '<p>Chicken and pork are in Friday pickup and available. One category appears on the home page.</p>'+
+        panel('Catalog', '<p>The home page links only to Friday pickup. Chicken and pork are available there. Decide how to list the bean box.</p>'+
           select('listing','Bean box status',this.settings.listing,c.listing)),
-        panel('Review and confirmation',select('details','Before the last click',this.settings.details,c.details)+
-          field('cta','Last button text, 1 to 36 characters',c.cta)+
-          select('receipt','After the last click',this.settings.receipt,c.receipt))
-      )+actions(btn('open','Save this version and hide editor'))
+        panel('Review and confirmation',select('details','What the shopper sees before ordering',this.settings.details,c.details)+
+          field('cta','Words on the order button, 1 to 36 characters',c.cta)+
+          select('receipt','Message after placing the order',this.settings.receipt,c.receipt))
+      )+actions(btn('open','Save and hide settings for shopper '+(s.runs.length+1)))
   },
   shop(s){
     const n=s.runs.length+1, c=s.config
-    if(s.screen==='handoff')return heading('Pass the device to shopper '+n+'.','Seller, stay quiet. Observer, record the shopper’s words on paper. Choose a classmate who hasn’t seen this store.')+
+    if(s.screen==='handoff')return heading('Shopper '+n+' takes over','The seller and observer stay quiet until the shopper finishes the questions.')+
       panel('Shopper’s task','<p>Try to order one box of bean tamales for Friday. Think aloud. Stop at any point if you would leave the store. No real transactions occur.</p>')+actions(btn('visit','Enter Boxed Tamales'))
-    if(s.screen==='recall')return heading('Shopper '+n+', what happened?','Answer from memory. Tell your observer which detail helped or confused you before returning the device.')+
+    if(s.screen==='recall')return heading('Shopper '+n+', what happened?','It is fine to be unsure. Your answer helps the seller see where the wording needs work.')+
       this.ask('paid','What happened to your money in the shop?',this.answers.paid)+
       this.ask('place','When and where could you collect your order?',this.answers.place)+
       this.ask('clue','Which detail affected your decision most?',this.answers.clue)+
@@ -182,8 +273,8 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
        actions(btn('done','Finish visit'))
   },
   observation(r,label){
-    return panel(label+' · '+this.status(r),'<p>Final button text in this build <strong>“'+esc(r.config.cta)+'”</strong></p>'+
-      '<p>'+this.text(this.answers.paid,r.paid)+'<br>'+this.text(this.answers.place,r.place)+'</p>'+
+    return panel(label+' · '+this.status(r),'<p>Seller’s button · <strong>“'+esc(r.config.cta)+'”</strong>'+(r.submitted||r.exit==='review'?'':' (shopper never reached it)')+'</p>'+
+      '<p><strong>Shopper’s answers</strong><br>'+this.text(this.answers.paid,r.paid)+'<br>'+this.text(this.answers.place,r.place)+'</p>'+
       '<p>Key detail · '+this.text(this.answers.clue,r.clue)+'</p>'+note(this.gaps(r),'info'))
   },
   view(s){
@@ -191,15 +282,15 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     if(s.step===1 || s.step===3)return this.shop(s)
     if(s.step===4)return heading('Did the second shopper get further?','Your intended improvement was “'+this.text(this.focusOptions,s.focus)+'.” Point to one observation that supports or challenges it.')+
       grid(...s.runs.map((r,i)=>this.observation(r,'Visit '+(i+1))))+
-      note('You changed '+s.edits.join(', ')+'. Two shoppers cannot establish a conversion lift. Write a rival explanation and one thing you would hold constant next time.','info')+
+      note('You changed '+s.edits.join(', ')+'. Two visits cannot show that your change caused more orders. Name one thing you would keep the same in a larger test.','info')+
       actions(btn('compare','Open a separate traffic sample'))
-    return heading('Five reservations. Which rate would you report?','These fictional visits come from a separate nested funnel. Keep your two classroom visits out of these counts.')+
-      metrics([['Product views',100],['Of those, carts',20],['Of those, reservations',5]])+
-      note('Write both fractions on paper. Enter percentages from 0 to 100. Keep your first answer visible on paper.','info')+
-      grid(field('cart','Cart to reservation (%)','','number'),field('full','Product to reservation (%)','','number'))+
+    return heading('Five reservations. Which rate would you report?','Start fresh with a separate shop sample. Leave your two classroom visits out. Follow the same visitors from the product page to the cart to the reservation.')+
+      metrics([['Viewed the product',100],['Of those, reached cart',20],['Of those, reserved',5]])+
+      note('Conversion rate = reservations ÷ visitors at the starting step × 100. Each question starts at a different step.','info')+
+      grid(field('cart','What % of cart visitors reserved?','','number'),field('full','What % of product visitors reserved?','','number'))+
       this.ask('next','What would you investigate next?',this.checks)+actions(btn('finish','Compare my calculations'))
   },
-  checks:[['listing','Watch a visitor try to find an item'],['review','Ask a shopper what the last button means'],['payment','Reconcile reservations against Stall 6 payments']],
+  checks:[['listing','Watch a visitor try to find an item'],['review','Ask a shopper what the last button means'],['payment','Match reservations to payments at Stall 6']],
   act(s,id,v){
     if((s.step===0 || s.step===2) && id==='open'){
       const config={listing:v.listing,details:v.details,receipt:v.receipt,cta:(v.cta||'').trim()}
@@ -250,7 +341,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
       rows.push(['Shopper '+(i+1),[this.status(r),this.text(this.answers.paid,r.paid),this.text(this.answers.place,r.place),this.text(this.answers.clue,r.clue)].join(' / ')])
       rows.push(['Evidence '+(i+1),this.gaps(r)])
     })
-    rows.push(['Revision',this.text(this.focusOptions,s.focus)+' · Changed '+s.edits.join(', ')+'. Two visits cannot establish lift.'])
+    rows.push(['Revision',this.text(this.focusOptions,s.focus)+' · Changed '+s.edits.join(', ')+'. Two visits cannot prove the edit caused an improvement.'])
     rows.push(['Separate sample','Your cart rate '+s.cart+'% vs 5/20 = 25%. Your full rate '+s.full+'% vs 5/100 = 5%. These count reservations. Payments are unknown.'])
     rows.push(['Next check',this.text(this.checks,s.next)+'. '+({listing:'80 visits never reached the cart. Watch for a barrier.',review:'15 cart visits stopped. Test a specific explanation.',payment:'Look for completed payments before claiming revenue.'})[s.next]])
     return rows
@@ -306,26 +397,49 @@ function route(){
 }
 function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
 function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function vocabulary(l){
+ return '<details class="tutor vocab"><summary>Words used in this case</summary><dl>'+l.terms.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl></details>'
+}
+function brief(l){
+ return '<dl class="purpose">'+[['Your role',l.role],['Your goal',l.goal],['On your paper',l.deliver]].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>'
+}
+function intro(l){
+ return heading(esc(l.hook),esc(l.intro))+brief(l)+
+ '<section class="paper"><div class="eyebrow">Start on paper · 1 minute</div><h3>'+esc(l.predict)+'</h3><p>Everyone writes a first answer by hand without AI. Keep it visible. Compare answers with your team, then choose one person to operate the device. A different person will explain the decision.</p></section>'+
+ actions(btn('_start','Begin the case →'),btn('_sheet','Print blank worksheet','secondary'))+
+ '<p class="tip">No printer? Use a blank sheet. Use only fictional details on screen. Your instructor will review your reasoning.</p>'+vocabulary(l);
+}
+function guidedView(l,s){
+ const [task,hint,check]=l.guide(s);
+ const guest=(key==='checkout'&&[1,3].includes(s.step))||(key==='search'&&[2,4].includes(s.step)&&!s.tries[s.drafts.length-1]?.hesitate);
+ const tools='<aside class="cue" aria-label="Step instructions"><div><b>What to do now</b><p>'+esc(task)+'</p></div>'+
+ '<div class="toolrow"><details class="tutor"><summary>Walk me through it</summary><div class="showhow"><p>'+esc(hint)+'</p>'+(check?'<p><strong>Before you continue</strong><br>'+esc(check)+'</p>':'')+'</div></details>'+
+ (guest?'':vocabulary(l)+'<details class="tutor"><summary>Review the brief</summary><p>'+esc(l.intro)+'</p>'+brief(l)+'</details>')+'</div></aside>';
+ const screen=l.view(s),pos=screen.indexOf('</h2>');
+ return pos<0?tools+screen:screen.slice(0,pos+5)+tools+screen.slice(pos+5);
+}
+function reportView(l,s){
+ return heading('Your decision record','The table shows what your team chose and what happened. Compare it with your first answer on paper.')+
+ '<div class="record">'+l.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+
+ '<section class="note finish"><strong>Now put the device down</strong><p>Write “At first I thought ___. When I saw ___, I decided ___ because ___.” You may keep your first decision if you can defend it.</p><b>Apply it to your blog</b><p>'+esc(l.debrief)+'</p></section>'+
+ '<p class="tip">To keep this run, select Print / Save PDF and choose Save as PDF in the print window. Open the saved file to check it. This site does not submit your work. Playing again clears this run.</p>'+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+}
+
 function draw(){
  const end=s.step===lab.stages.length,start=s.step<0;
  document.title=lab.title+' • MARK 4360';
  $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
  const steps=['Brief',...lab.stages,'Record'];
  let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
- let inner;
- if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
- '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
- else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
- '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
- actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
- else inner=lab.view(s);
- $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const inner=start?intro(lab):end?reportView(lab,s):guidedView(lab,s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STEP '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Practice only · Work stays in this browser':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
  const form=$('form');form.onsubmit=e=>e.preventDefault();
  for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
  form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
 }
 function sheetMarkup(k,L){
- const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches or longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-id]');if(!b||!key)return;
@@ -358,7 +472,7 @@ document.addEventListener('click',e=>{
  s=copy;
  }
  draft={};if(id!=='_start')save();draw();
- if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+ if(oldStep===s.step&&$('form').querySelector('.cue')&&['A','B','C','preview'].includes(id)){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('clearDialog'))$('clearDialog').querySelector('button').click()});
 window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));

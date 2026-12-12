@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The Customer Avatar Interview | MARK 4360</title><meta name="description" content="A fictional Edinburg rescue needs food packers. Two renters love dogs and neither can keep one. Find out what each could actually do before you ask.">
-<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#303033">
+<title>The Customer Avatar Interview | MARK 4360</title><meta name="description" content="A fictional Edinburg rescue needs food packers. Two renters love dogs and neither can keep one. Find out what each could actually do before you ask.">
+<style>:root{--ink:#303033;--brand:#cb4900;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#cb4900;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
 button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
@@ -80,26 +80,103 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
 @media print{
  body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
  .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
- main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
  .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
  h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
  body.sheet main{display:none}body.sheet #handouts{display:block}
  .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
  .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
- .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:19pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
 }
+:root{--ink:#303033;--slate:#515156;--line:#d4d4d7;--brand:#cb4900;--orange:#cb4900;--tint:#fff3ea;--fog:#f6f6f6;--green:#414146;--oncream:#943400}
+header{background:#303033;border-top:4px solid var(--brand)}.brand b{letter-spacing:.055em}.brand span{color:white}
+.brand{gap:14px}.brand span{border-color:#929296;letter-spacing:.02em}
+.rail .stamp,.stamp,.note.warn,.choice.chosen{color:var(--oncream);background:var(--tint)}.note{color:#303033;background:#f6f6f6;border-left-color:#646469}.note.good{background:#f3f5f3;border-color:#4b6351}.note.warn,.paper,.cue{border-left:4px solid var(--brand)}
+.note.warn,.note.good{color:#303033}.rail .eyebrow,.hero .eyebrow,li[aria-current=step],.hero aside span,.paper .eyebrow,.builders a:hover,.quiet:hover,.handhead{color:var(--oncream)}
+.rail .done span{background:#f1f1f2;color:#333;border-color:#a0a0a4}
+.rail li[aria-current=step] span{background:var(--brand);color:white}.metrics>div,th{background:#f2f2f3}.metrics span,.lead,.choice span span{color:#46464b}
+button:focus-visible,summary:focus-visible,a:focus-visible,select:focus,input:focus,textarea:focus{outline:3px solid #8b3300;outline-offset:3px}header a:focus-visible,header button:focus-visible{outline-color:white}
+.workspace{margin-top:28px;gap:3.4%}.work{padding:clamp(18px,2.5vw,34px)}.activity{margin-bottom:17px}.paper{padding:16px 19px;margin:18px 0;background:#fff6ef}.paper h3{font-size:20px}
+.purpose{margin:12px 0}.purpose>div{display:grid;grid-template-columns:8em 1fr;gap:8px;border-top:1px solid #e6e6e6;padding:9px 0}.purpose dt,.vocab dt{font-weight:700}.purpose dd,.vocab dd{margin:0}
+.cue{background:#fff6ef;padding:13px 17px 6px;border-radius:0 10px 10px 0;margin:14px 0 17px}
+.cue>div>b{font-size:14px;color:var(--oncream)}.cue>div>p{margin:2px 0 5px;font-weight:550;line-height:1.4}
+.toolrow{display:flex;align-items:flex-start;gap:0 18px;flex-wrap:wrap}.tutor{font-size:15px;max-width:100%}
+.tutor summary{font-weight:650;cursor:pointer;color:#853000;padding:10px 2px;min-height:44px}
+.tutor summary:hover{text-decoration:underline}.toolrow .tutor[open]{flex:1 0 100%}.tutor[open]>summary{border-bottom:1px solid #e9d7cb}
+.tutor>dl{margin:0 0 10px}.vocab dl>div{padding:9px 0;border-bottom:1px solid #dedede}
+.tutor[open] .purpose>div{border-color:#e2d7cf}.tutor[open] .purpose>div:first-child{border:0}
+.showhow{line-height:1.5;padding:2px 0}.showhow>p{margin:10px 0}.finish p{margin:3px 0 9px}.finish p:last-child{margin-bottom:0}
+.tip{font-size:15px;color:var(--slate);margin:15px 0 4px}.autosave{font-size:13px}.actions+.tip{margin-top:16px}.quiet{color:#923300}
+label select{color:#303033}.choice b{text-wrap:pretty}.rail p{font-size:15px}.scroll:focus-visible{outline-color:#893100}
+.rail .eyebrow{letter-spacing:.045em}.shelf+div h2{color:var(--ink)}.tile .foot{color:#a73a00}
+@media(max-width:610px){.purpose>div{display:block;padding:8px 0}.purpose dt{font-size:14px;margin-bottom:2px}.cue{padding:13px 12px 8px}.toolrow{gap:0 10px}.toolrow .tutor{width:100%}.tutor summary{padding:10px 0}.rail .eyebrow{font-size:11px}.workspace{margin-top:15px}.paper{padding:14px}.brand span{display:none}.actions{margin-top:16px}}
+@media print{.cue,.tutor,.tip,.autosave{display:none!important}.work{padding:0}.workspace{margin:0}.record>div{font-size:10pt;padding:4.6pt 0}.note.finish{margin:7pt 0 0;font-size:10pt;line-height:1.24}.finish p{margin:2pt 0 5pt}.rail p{font-size:10pt}.rail:before{content:'MARK 4360   /   2027   /   ';color:#863000}}
 </style></head><body>
 <a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
-<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<header><div class="wrap"><div class="brand"><b>MARK 4360</b><span>Marketing Lab</span></div><nav id="tools"></nav></div></header>
 <main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
-<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<footer class="wrap"><strong>MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
 <div id="handouts"></div>
 <script>const labs={avatar:(()=>{const lab = {
   title:'The Customer Avatar Interview',
   module:'04', scenario:'Volunteer desk · Edinburg', minutes:25,
   hook:'Would a cheaper adoption fee change a lease?',
-  intro:'A fictional Edinburg rescue needs food packers. Two renters love dogs and neither can keep one. Find out what each could actually do before you ask.',
-  predict:'By hand, write your first invitation and star the assumption it depends on.',
+  intro:'An Edinburg animal rescue needs people to pack bags of pet food this Saturday from 10 to 11 a.m. Two renters love dogs. Neither can keep one at home.',
+  role:'You write social posts and invitations for the rescue’s volunteer team.',
+  goal:'Interview one renter, then test an invitation that fits what you learn.',
+  deliver:'Keep one exact quote, your first and revised invitations, and four AIDA rows with a count for each.',
+  predict:'Write one sentence inviting a renter to help. Star one thing you are assuming about that person.',
+  terms:[
+    ['Customer avatar','A short profile that helps you decide what to say to one kind of person. Here the person is a possible volunteer.'],
+    ['Lease','The agreement between a renter and the property owner. It can limit what pets the renter may keep.'],
+    ['Shift','The specific time someone is expected to volunteer. Staff confirm which shifts exist.'],
+    ['Motivation','What the person wants to get out of helping. Look for their reason in their own words.'],
+    ['Barrier','Something that gets in the way of taking an action, even if the person wants to do it.'],
+    ['Assumption','A detail you believe but still need to check. Mark it with a star on paper.'],
+    ['Call to action','The one thing you ask someone to do next, such as opening a guide.'],
+    ['AIDA','Awareness, Interest, Desire and Action. Use these four prompts to plan messages. People can skip stages.'],
+    ['Measure','A count that tells you whether the requested action happened. Identify the record you would check.']
+  ],
+  guide(s){
+    const who=this.people[s.who]?.[0];
+    if(s.step===0)return [
+      'Read both comments. Tap one renter to interview. Stay with that person for the whole case.',
+      'Use the renter your instructor assigned or choose either one. One teammate can read the questions while another reads the replies.',
+      'Underline what you already know on paper. Star what you still need to ask. To meet the other renter, replay after saving your work.'
+    ];
+    if(s.step===1){
+      if(s.asked.length===3)return [
+        'Read the last reply aloud. Copy one useful quote on paper, then choose “Build the avatar” below.',
+        'An avatar is a short profile. Try “They want ___, but ___ may get in the way.” If you have no evidence for a blank, leave it open.',
+        'You’ve used all three turns. You will see all three replies again and select one as evidence.'
+      ];
+      return [
+        s.asked.length?'Read the newest answer aloud. Pass the device and choose another question below.':'Discuss what you need to know, then tap your first question. Each tap uses one of three turns.',
+        'Imagine a club needs a driver. “I like road trips” tells you about interest. What would you ask before promising the club a ride?',
+        'Before tapping, say how a different reply could change your invitation. Each question can be asked once.'
+      ];
+    }
+    if(s.step===2)return [
+      'Write a brief profile on paper. On screen, choose a quote, a claim about the shift and a draft invitation.',
+      'To pin a quote, select the numbered answer in the first menu. If none settles availability, pick the closest clue and explain what is missing.',
+      'Read the sample messages before choosing. Test the closest one to your own wording. Your three choices will be recorded before you see a reaction.'
+    ];
+    if(s.step===3&&!s.consult)return [
+      'Read the response to your draft. Tap one person below for a final check before revising.',
+      'What do you still need to know? '+who+' can confirm personal plans. The coordinator can confirm what the rescue will offer.',
+      'You only get one follow-up. A repeated question can confirm the same information. Your original quote and claim stay on record.'
+    ];
+    if(s.step===3)return [
+      'Underline the follow-up on paper. Write your revised invitation, then choose and test a final draft below.',
+      'Try “Because I learned ___, I will ask for ___.” Check the choices again. Keep the same draft if you can explain why it still fits.',
+      'Select your final draft even if it matches the first. Your next screen will show the response and ask what you would count.'
+    ];
+    return [
+      'Draw four AIDA rows on paper. Then choose one measure on screen for your final invitation.',
+      'For a club event, an interest post might say “See our workshop schedule.” The next action is opening the schedule. Count schedule opens.',
+      'Use the selected message as your guide. If the rescue cannot offer it yet, decide who must approve it. Keep actual attendance as a separate check.'
+    ];
+  },
   stages:['Renters','Interview','Avatar','Retest','AIDA'],
   debrief:'For your own blog, write one reader objection, one line that responds to it and one question that would test your assumption.',
   init:()=>({who:'',asked:[],pin:'',claim:'',first:'',consult:'',last:'',metric:''}),
@@ -115,7 +192,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     price:['Would half off the adoption fee help?','I’d still have the same lease.','The rent agreement rules out pets at any price.'],
     interest:['You’d love to volunteer with us, right?','Sure, that sounds fun.','Sure, I’d like to help.']
   },
-  claims:{free:'Can make this shift',busy:'Cannot make this shift',unknown:'Availability still open'},
+  claims:{free:'Can work this shift',busy:'Cannot work this shift',unknown:'I still don’t know if they can attend'},
   offers:{
     pack:['Invite to pack','Pack food bags in Edinburg this Saturday, 10 to 11 a.m. No pet at home needed. Want the signup link?'],
     guide:['Show the task','Want to see our three-photo guide to packing one bag before deciding?'],
@@ -128,7 +205,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   evidence(s){
     const supported=s.asked.includes('time') ? (s.who==='mar'?'free':'busy') : 'unknown';
     const justified=s.claim===supported && (supported==='unknown'||s.pin==='time');
-    return [justified,(supported==='unknown'?'You still needed to ask about this Saturday.':this.people[s.who][0]+(supported==='free'?' can':' cannot')+' attend this Saturday. '+(s.pin==='time'?'Your quote addresses the date.':'Pin the reply about this Saturday to support the claim.'))];
+    return [justified,(supported==='unknown'?'The three answers leave this Saturday uncertain.':this.people[s.who][0]+(supported==='free'?' can':' cannot')+' attend this Saturday. '+(s.pin==='time'?'Your quote addresses that date.':'The reply about this Saturday gives stronger evidence.'))];
   },
   response(s,k){
     const mar=s.who==='mar';
@@ -136,18 +213,18 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
       case 'pack':return [mar?'I’m free then. Send the link and I’ll take a look.':'My shift starts at 10 this Saturday. I can’t do that hour.',mar?'Requested link. Signup and attendance remain unknown.':'Schedule conflict. No signup.','sign'];
       case 'guide':return [mar?'Yes, I’d like to see what I would be doing.':'Yes. I could share that with my coworker.','Interested. Opening the guide remains unverified.','open'];
       case 'fee':return ['A discount won’t change my lease.','Declined. The rescue still needs food packers.','adopt'];
-      case 'early':return ['Staff review • This time has no approval. Hold the invitation.','Blocked before sending. No renter response.','review'];
+      case 'early':return ['We haven’t approved the 8 to 9 a.m. shift. Hold the invitation.','The renter never received this draft.','review'];
       case 'notify':return ['Yes, show me where I can request that notice.','Interest only. No request recorded or shift promised.','opt'];
     }
   },
   list(obj){return [['','Choose one'],...Object.entries(obj)]},
   offered(s){return Object.keys(this.offers).filter(k=>k!=='notify'||s.consult==='staff')},
   menu(s,name,label){
-    return select(name,label,[['','Choose an invitation'],...this.offered(s).map(k=>[k,this.offers[k][0]])])+
-      this.offered(s).map(k=>'<p><b>'+this.offers[k][0]+'</b> · '+this.offers[k][1]+'</p>').join('');
+    return panel('Invitation options',this.offered(s).map(k=>'<p><b>'+this.offers[k][0]+'</b> · '+this.offers[k][1]+'</p>').join(''))+
+      select(name,label,[['','Choose an invitation'],...this.offered(s).map(k=>[k,this.offers[k][0]])]);
   },
   extra(s){
-    if(s.consult==='staff')return 'Coordinator • We can send a one-time notice to people who request it. No other shift is staffed.';
+    if(s.consult==='staff')return 'Coordinator · We can send a one-time notice to people who request it. No other shift is staffed.';
     if(s.consult==='check')return this.people[s.who][0]+' • '+this.answer(s,'time')+' '+this.answer(s,'reason');
     return '';
   },
@@ -156,36 +233,35 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     const quote=k=>'“'+this.answer(s,k)+'”';
     if(s.step===0)return heading('Who will you interview?',this.roster)+
       grid(...Object.keys(this.people).map(k=>choice(k,this.people[k][0],'“'+this.people[k][1]+'”')))+
-      note('Pick one renter. Another table can take the other. These are scripted conversations. Nothing is sent.','info');
+      note('These conversations use scripted replies. You will choose three questions, test a message and make one final check. Nothing is sent.','info');
     if(s.step===1){
       const keys=Object.keys(this.prompts).filter(k=>!s.asked.includes(k));
-      return heading(person+' · '+s.asked.length+' of 3 questions asked',this.roster)+
-        (s.asked.length<3?'<p>Read the latest reply aloud. Pass the device. Select one question to spend a turn.</p>':'')+
-        (s.asked.length?panel('Conversation · newest first',s.asked.slice().reverse().map(k=>'<p><b>You</b> · '+this.prompts[k][0]+'</p><blockquote>'+quote(k)+'</blockquote>').join('')):note(person+' · '+this.people[s.who][1],'info'))+
+      return heading(person+' · '+s.asked.length+' of 3 questions asked','Food packing · Edinburg · This Saturday, 10 to 11 a.m.')+
+        (s.asked.length?panel('Conversation · newest first',s.asked.slice().reverse().map(k=>'<p><b>You</b> · '+this.prompts[k][0]+'</p><blockquote>'+person+' · '+quote(k)+'</blockquote>').join('')):note(person+' · '+this.people[s.who][1],'info'))+
         (s.asked.length===3?actions(btn('profile','Build the avatar')):grid(...keys.map(k=>choice('ask_'+k,this.prompts[k][0],'Ask '+person))));
     }
-    if(s.step===2)return heading('What did '+person+' actually tell you?','On paper, write one motivation, one barrier and one detail to verify. Mark any guesses.')+
+    if(s.step===2)return heading('What did '+person+' actually tell you?','Why might they help? What could stop them? Which detail do you still need to check? Star any guesses.')+
+      note('Original comment · “'+this.people[s.who][1]+'”','info')+
       panel('Interview record',s.asked.map((k,i)=>'<p><b>'+(i+1)+'. '+this.prompts[k][0]+'</b><br>'+quote(k)+'</p>').join(''))+
-      select('pin','Pin a reply for the availability discussion',[['','Choose a quote'],...s.asked.map((k,i)=>[k,(i+1)+'. '+this.answer(s,k)])])+
-      select('claim','What can you support about Saturday, 10 to 11?',this.list(this.claims))+
-      note('If time is still uncertain, pin the closest clue and explain what it leaves open.','info')+
-      this.menu(s,'first','First draft · choose one to preview')+actions(btn('try','Test the draft'));
+      select('pin','1. Which reply will you use as evidence?',[['','Choose a quote'],...s.asked.map((k,i)=>[k,(i+1)+'. '+this.answer(s,k)])])+
+      select('claim','2. What can you say about this Saturday from 10 to 11 a.m.?',this.list(this.claims))+
+      this.menu(s,'first','3. Which invitation will you test first?')+actions(btn('try','Test the draft'));
     if(s.step===3){
       const [ok,feedback]=this.evidence(s), [reply,status]=this.response(s,s.first);
       return heading('Would that invitation work?',this.offers[s.first][1])+
         panel(s.first==='early'?'Approval check':person+' replies','<blockquote>'+reply+'</blockquote><p>'+status+'</p>')+
-        note('You chose “'+this.claims[s.claim]+'”. '+feedback,ok?'good':'warn')+
-        (!s.consult?heading('One check before you revise','Choose one source. Underline what changes on paper.')+
+        note('<b>From your original interview</b><br>You chose “'+this.claims[s.claim]+'” using '+quote(s.pin)+'<br>'+(ok?'The evidence fits. ':'Revisit that claim. ')+feedback,ok?'good':'warn')+
+        (!s.consult?heading('One check before you revise')+
           grid(choice('check','Check with '+person,'Revisit this Saturday and the reason for helping.'),choice('staff','Ask the coordinator','Can we support a different time or send an update?')):
-          note(this.extra(s),'info')+this.menu(s,'last','Final draft · keep your first choice or revise it')+
+          note('<b>Your follow-up</b><br>'+this.extra(s)+(s.consult==='staff'?'<br>“Offer updates” is now available.':''),'info')+this.menu(s,'last','Final draft · keep your first choice or revise it')+
           actions(btn('revise','Try the final draft')));
     }
     const [reply,status]=this.response(s,s.last);
     return heading('What would count as action?',this.offers[s.last][1])+
       panel(s.last==='early'?'Staff check':person+' replies','<blockquote>'+reply+'</blockquote><p>'+status+'</p>')+
-      note('On paper draw four rows for awareness, interest, desire and action. Give each a format, opening line, next step and count. Which row could a friend help this person skip?','info')+
-      select('metric','What would you track for this final invitation? Hold unsupported offers.',this.list(this.measures))+
-      '<p>Write one separate check for actual attendance. No system here records a real signup.</p>'+actions(btn('finish','Compare and debrief'));
+      panel('Plan four messages on paper','<p>For each row, write a post format, first line, next step and the number you would count.</p><ol><li><b>Awareness</b> · Get noticed.</li><li><b>Interest</b> · Explain what the job involves.</li><li><b>Desire</b> · Help '+person+' picture doing it.</li><li><b>Action</b> · Ask for one specific step.</li></ol><p>Which row could a friend help '+person+' skip?</p>')+
+      select('metric','Which record would show that the final invitation worked?',this.list(this.measures))+
+      '<p>If staff blocked the draft, choose what happens before sending it. On paper, name a separate way to verify who arrived. This simulation registers nobody.</p>'+actions(btn('finish','Compare and debrief'));
   },
   act(s,id,v){
     const valid=(obj,k)=>Object.keys(obj).includes(k);
@@ -196,16 +272,18 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
       return 'Ask three different questions. Each one gets one turn.';
     }
     if(s.step===2&&id==='try'){
-      if(!s.asked.includes(v.pin)||!valid(this.claims,v.claim)||!this.offered(s).includes(v.first))return 'Choose a reply, an availability judgment and a first draft.';
+      if(!s.asked.includes(v.pin))return 'Choose one numbered quote in menu 1. You can still say the shift is uncertain.';
+      if(!valid(this.claims,v.claim))return 'Use menu 2 to say whether this person can work this Saturday or you still need to check.';
+      if(!this.offered(s).includes(v.first))return 'Choose the message to test in menu 3, below the invitation options.';
       s.pin=v.pin;s.claim=v.claim;s.first=v.first;s.step++;return;
     }
     if(s.step===3){
       if(!s.consult&&['staff','check'].includes(id)){s.consult=id;return}
       if(s.consult&&id==='revise'&&this.offered(s).includes(v.last)){s.last=v.last;s.step++;return}
-      return 'Use one check, then choose a final invitation.';
+      return s.consult?'Select a final invitation, even if you want to keep the first one.':'Choose one person to ask before revising.';
     }
     if(s.step===4&&id==='finish'&&valid(this.measures,v.metric)){s.metric=v.metric;s.step++;return}
-    return 'Select an available option before continuing.';
+    return 'Choose a measure for the last invitation, or hold it if staff blocked it.';
   },
   report(s){
     const [ok,feedback]=this.evidence(s), [reply,status,target]=this.response(s,s.last);
@@ -268,26 +346,49 @@ function route(){
 }
 function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
 function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function vocabulary(l){
+ return '<details class="tutor vocab"><summary>Words used in this case</summary><dl>'+l.terms.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl></details>'
+}
+function brief(l){
+ return '<dl class="purpose">'+[['Your role',l.role],['Your goal',l.goal],['On your paper',l.deliver]].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>'
+}
+function intro(l){
+ return heading(esc(l.hook),esc(l.intro))+brief(l)+
+ '<section class="paper"><div class="eyebrow">Start on paper · 1 minute</div><h3>'+esc(l.predict)+'</h3><p>Everyone writes a first answer by hand without AI. Keep it visible. Compare answers with your team, then choose one person to operate the device. A different person will explain the decision.</p></section>'+
+ actions(btn('_start','Begin the case →'),btn('_sheet','Print blank worksheet','secondary'))+
+ '<p class="tip">No printer? Use a blank sheet. Use only fictional details on screen. Your instructor will review your reasoning.</p>'+vocabulary(l);
+}
+function guidedView(l,s){
+ const [task,hint,check]=l.guide(s);
+ const guest=(key==='checkout'&&[1,3].includes(s.step))||(key==='search'&&[2,4].includes(s.step)&&!s.tries[s.drafts.length-1]?.hesitate);
+ const tools='<aside class="cue" aria-label="Step instructions"><div><b>What to do now</b><p>'+esc(task)+'</p></div>'+
+ '<div class="toolrow"><details class="tutor"><summary>Walk me through it</summary><div class="showhow"><p>'+esc(hint)+'</p>'+(check?'<p><strong>Before you continue</strong><br>'+esc(check)+'</p>':'')+'</div></details>'+
+ (guest?'':vocabulary(l)+'<details class="tutor"><summary>Review the brief</summary><p>'+esc(l.intro)+'</p>'+brief(l)+'</details>')+'</div></aside>';
+ const screen=l.view(s),pos=screen.indexOf('</h2>');
+ return pos<0?tools+screen:screen.slice(0,pos+5)+tools+screen.slice(pos+5);
+}
+function reportView(l,s){
+ return heading('Your decision record','The table shows what your team chose and what happened. Compare it with your first answer on paper.')+
+ '<div class="record">'+l.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+
+ '<section class="note finish"><strong>Now put the device down</strong><p>Write “At first I thought ___. When I saw ___, I decided ___ because ___.” You may keep your first decision if you can defend it.</p><b>Apply it to your blog</b><p>'+esc(l.debrief)+'</p></section>'+
+ '<p class="tip">To keep this run, select Print / Save PDF and choose Save as PDF in the print window. Open the saved file to check it. This site does not submit your work. Playing again clears this run.</p>'+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+}
+
 function draw(){
  const end=s.step===lab.stages.length,start=s.step<0;
  document.title=lab.title+' • MARK 4360';
  $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
  const steps=['Brief',...lab.stages,'Record'];
  let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
- let inner;
- if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
- '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
- else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
- '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
- actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
- else inner=lab.view(s);
- $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const inner=start?intro(lab):end?reportView(lab,s):guidedView(lab,s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STEP '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Practice only · Work stays in this browser':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
  const form=$('form');form.onsubmit=e=>e.preventDefault();
  for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
  form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
 }
 function sheetMarkup(k,L){
- const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches or longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-id]');if(!b||!key)return;
@@ -320,7 +421,7 @@ document.addEventListener('click',e=>{
  s=copy;
  }
  draft={};if(id!=='_start')save();draw();
- if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+ if(oldStep===s.step&&$('form').querySelector('.cue')&&['A','B','C','preview'].includes(id)){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('clearDialog'))$('clearDialog').querySelector('button').click()});
 window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));

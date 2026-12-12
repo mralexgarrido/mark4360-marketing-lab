@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The Analytics Detective | MARK 4360</title><meta name="description" content="Our fictional newsletter drew 400 visits in January and 500 in February. Both months brought 20 new confirmed readers. The editor needs your recommendation before buying more traffic.">
-<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#303033">
+<title>The Analytics Detective | MARK 4360</title><meta name="description" content="Our fictional newsletter drew 400 visits in January and 500 in February. Both months brought 20 new confirmed readers. The editor needs your recommendation before buying more traffic.">
+<style>:root{--ink:#303033;--brand:#cb4900;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#cb4900;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
 button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
@@ -80,61 +80,137 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
 @media print{
  body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
  .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
- main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
  .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
  h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
  body.sheet main{display:none}body.sheet #handouts{display:block}
  .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
  .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
- .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:19pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
 }
+:root{--ink:#303033;--slate:#515156;--line:#d4d4d7;--brand:#cb4900;--orange:#cb4900;--tint:#fff3ea;--fog:#f6f6f6;--green:#414146;--oncream:#943400}
+header{background:#303033;border-top:4px solid var(--brand)}.brand b{letter-spacing:.055em}.brand span{color:white}
+.brand{gap:14px}.brand span{border-color:#929296;letter-spacing:.02em}
+.rail .stamp,.stamp,.note.warn,.choice.chosen{color:var(--oncream);background:var(--tint)}.note{color:#303033;background:#f6f6f6;border-left-color:#646469}.note.good{background:#f3f5f3;border-color:#4b6351}.note.warn,.paper,.cue{border-left:4px solid var(--brand)}
+.note.warn,.note.good{color:#303033}.rail .eyebrow,.hero .eyebrow,li[aria-current=step],.hero aside span,.paper .eyebrow,.builders a:hover,.quiet:hover,.handhead{color:var(--oncream)}
+.rail .done span{background:#f1f1f2;color:#333;border-color:#a0a0a4}
+.rail li[aria-current=step] span{background:var(--brand);color:white}.metrics>div,th{background:#f2f2f3}.metrics span,.lead,.choice span span{color:#46464b}
+button:focus-visible,summary:focus-visible,a:focus-visible,select:focus,input:focus,textarea:focus{outline:3px solid #8b3300;outline-offset:3px}header a:focus-visible,header button:focus-visible{outline-color:white}
+.workspace{margin-top:28px;gap:3.4%}.work{padding:clamp(18px,2.5vw,34px)}.activity{margin-bottom:17px}.paper{padding:16px 19px;margin:18px 0;background:#fff6ef}.paper h3{font-size:20px}
+.purpose{margin:12px 0}.purpose>div{display:grid;grid-template-columns:8em 1fr;gap:8px;border-top:1px solid #e6e6e6;padding:9px 0}.purpose dt,.vocab dt{font-weight:700}.purpose dd,.vocab dd{margin:0}
+.cue{background:#fff6ef;padding:13px 17px 6px;border-radius:0 10px 10px 0;margin:14px 0 17px}
+.cue>div>b{font-size:14px;color:var(--oncream)}.cue>div>p{margin:2px 0 5px;font-weight:550;line-height:1.4}
+.toolrow{display:flex;align-items:flex-start;gap:0 18px;flex-wrap:wrap}.tutor{font-size:15px;max-width:100%}
+.tutor summary{font-weight:650;cursor:pointer;color:#853000;padding:10px 2px;min-height:44px}
+.tutor summary:hover{text-decoration:underline}.toolrow .tutor[open]{flex:1 0 100%}.tutor[open]>summary{border-bottom:1px solid #e9d7cb}
+.tutor>dl{margin:0 0 10px}.vocab dl>div{padding:9px 0;border-bottom:1px solid #dedede}
+.tutor[open] .purpose>div{border-color:#e2d7cf}.tutor[open] .purpose>div:first-child{border:0}
+.showhow{line-height:1.5;padding:2px 0}.showhow>p{margin:10px 0}.finish p{margin:3px 0 9px}.finish p:last-child{margin-bottom:0}
+.tip{font-size:15px;color:var(--slate);margin:15px 0 4px}.autosave{font-size:13px}.actions+.tip{margin-top:16px}.quiet{color:#923300}
+label select{color:#303033}.choice b{text-wrap:pretty}.rail p{font-size:15px}.scroll:focus-visible{outline-color:#893100}
+.rail .eyebrow{letter-spacing:.045em}.shelf+div h2{color:var(--ink)}.tile .foot{color:#a73a00}
+@media(max-width:610px){.purpose>div{display:block;padding:8px 0}.purpose dt{font-size:14px;margin-bottom:2px}.cue{padding:13px 12px 8px}.toolrow{gap:0 10px}.toolrow .tutor{width:100%}.tutor summary{padding:10px 0}.rail .eyebrow{font-size:11px}.workspace{margin-top:15px}.paper{padding:14px}.brand span{display:none}.actions{margin-top:16px}}
+@media print{.cue,.tutor,.tip,.autosave{display:none!important}.work{padding:0}.workspace{margin:0}.record>div{font-size:10pt;padding:4.6pt 0}.note.finish{margin:7pt 0 0;font-size:10pt;line-height:1.24}.finish p{margin:2pt 0 5pt}.rail p{font-size:10pt}.rail:before{content:'MARK 4360   /   2027   /   ';color:#863000}}
 </style></head><body>
 <a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
-<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<header><div class="wrap"><div class="brand"><b>MARK 4360</b><span>Marketing Lab</span></div><nav id="tools"></nav></div></header>
 <main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
-<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<footer class="wrap"><strong>MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
 <div id="handouts"></div>
 <script>const labs={detective:(()=>{const lab = {
   title: 'The Analytics Detective',
   module: '13',
   scenario: 'Campus Lunch Guide · Edinburg',
   hook: 'Would you pay for another 100 visits?',
-  intro: 'Our fictional newsletter drew 400 visits in January and 500 in February. Both months brought 20 new confirmed readers. The editor needs your recommendation before buying more traffic.',
-  predict: 'Write one reason the reader count stayed flat and one observation that could change your mind.',
+  intro: 'The Campus Lunch Guide emails students weekly meal ideas. Its signup page drew 400 visits in January and 500 in February. Each month, just 20 new readers clicked the confirmation link in their email.',
+  role: 'You are the analyst advising the editor before the next ad purchase.',
+  goal: 'Use two evidence files and one test to decide whether to buy another 100 visits.',
+  deliver: 'Show both signup rates, your first explanation, the evidence you found and two sentences advising the editor.',
+  predict: 'Why might 100 extra visits have brought zero extra confirmed readers? Write one idea and what could change your mind.',
+  terms: [
+    ['Visit','One trip to the signup page. The same person could visit more than once.'],
+    ['Confirmation','A new reader clicks the email link after submitting the form. Count that reader once.'],
+    ['Conversion rate','Here, divide new confirmed readers by visits for the same group. Multiply by 100 to get a percentage.'],
+    ['Percentage point','The difference between two percentages. Moving from 8% to 6% means a drop of 2 percentage points.'],
+    ['Channel mix','The share of visits coming from each source. For example, 30 search visits and 10 social visits make a 75% search, 25% social mix.'],
+    ['Dashboard','A report summarizing activity. Compare its counts with the records behind them.'],
+    ['Diagnostic','A check you run to investigate one possible explanation. Decide which result would change your advice.'],
+    ['Evidence','A specific observed number or result. A possible reason for that result is an interpretation.'],
+    ['Estimate','What a calculation suggests might happen under chosen assumptions. Actual people are counted in whole numbers.']
+  ],
+  guide(s){
+    if(s.step===0)return [
+      'Calculate both percentages on paper, then enter them and choose your first explanation.',
+      'For 3 confirmations from 50 visits, write 3 ÷ 50 × 100 = 6%. Enter 6 in the box. Use the counts from each month separately.',
+      'Pick A unless your instructor assigned B. Your first idea stays on record. You can change your explanation after investigating.'
+    ];
+    if(s.step===1){
+      if(!s.files.length)return [
+        'Write what you expect to find, then tap one file to open it. You have two requests.',
+        'Try “If my idea is right, I expect ___ to change between January and February.” Choose a file that could show you that change.',
+        'Every file opens immediately and uses one request. You can still reread it later.'
+      ];
+      if(s.files.length===1)return [
+        'Copy one observation from file one. Predict what a second file could tell you, then open it below.',
+        'Ask a teammate to suggest a different explanation. What would you expect to see if they were right?',
+        'The next file uses your last request. The remaining files will open after your decision.'
+      ];
+      return [
+        'Write one finding from each file, then go to the test choices below.',
+        'Read each number with its label and month. Two files can describe the same people in different ways. Adding both totals can count them twice.',
+        'Summarize what the files leave uncertain. Your next step lets you run one check.'
+      ];
+    }
+    if(s.step===2)return [
+      'Predict a result that could change your mind on paper. Select one test to run it immediately.',
+      'Ask “If this test comes back normal, what explanation would I question?” You can reread both files below the choices.',
+      'You get one test before your decision. Any other results stay closed until you commit.'
+    ];
+    if(s.step===3)return [
+      'Write two sentences to the editor. Fill all four menus, then lock your team’s advice.',
+      'Try “We saw ___ in ___, so we recommend ___.” Then add “We still cannot tell ___.” A request for more evidence needs a specific question.',
+      'Your explanation can change. Cite a file you opened or the test you ran. Locking your advice shows the complete case.'
+    ];
+    return [
+      'Compare the full case with your decision. Revise one sentence on paper, then open your report below.',
+      'Point to a fact you did not have when you chose. Would it change what the editor should do or only how certain you feel?',
+      'The report keeps your choices from before the reveal. If you stand by them, write why. Save the report before replaying.'
+    ];
+  },
   minutes: 22,
   stages: ['Brief','Files','Test','Decision','Reveal'],
   debrief: 'For your own blog, what could change the signup rate even if your writing stayed exactly the same? Sketch the two rows you would request.',
   init: () => ({files:[]}),
-  leads: {mix:'The mix alone explains the rate change',phone:'A phone form failed',count:'The dashboard missed readers',open:'Still unresolved'},
-  checks: {mix:'Replay the January channel mix',phone:'Try the archived form on two devices',count:'Match confirmations to the email list'},
+  leads: {mix:'The share of visits from each source explains the drop',phone:'The form failed on phones',count:'The dashboard missed confirmed readers',open:'I need more evidence'},
+  checks: {mix:'Try January’s mix of visits',phone:'Test February’s form on two devices',count:'Match the report to the email list'},
   moves: {
     buy:'Buy 100 more visits right away',
     mix:'Run a small test of traffic sources',
     phone:'Pause promotion, fix and retest the form',
-    count:'Reconcile the reporting pipeline first',
-    open:'Request another diagnostic before spending'
+    count:'Check how confirmations reach the report',
+    open:'Ask for one more test before spending'
   },
   limits: {cause:'We found the single cause of the decline.',scope:'Our evidence has limits. Another explanation could still fit.',future:'The same rate will hold for the next 100 visits.'},
   options(obj){return [['','Choose one'],...Object.entries(obj)]},
   filesFor(s) {
     const a = s.run === 'A'
     return {
-      mix: ['Acquisition log','Did the people arriving change?',
+      mix: ['Acquisition log','Where did visitors come from and how many signed up?',
         table(['Month','Channel','Visits','Confirmed'],[
           ['Jan','Search',300,18],['Jan','Social',100,2],
           ['Feb','Search',a?250:400,a?15:18],['Feb','Social',a?250:100,a?5:2]
-        ])+'<p>Each visit has one channel. Calculate both rates within each month.</p>'],
-      phone: ['Device funnel','Did one type of device lose submissions?',
+        ])+'<p>Each visit counts under one source. In each row, divide confirmed readers by visits. Compare search with search, then social with social.</p>'],
+      phone: ['Device funnel','Where did phone and computer users stop?',
         table(['Month','Device','Visits','Submitted','Confirmed'],[
           ['Jan','Phone',200,20,10],['Jan','Desktop',200,20,10],
           ['Feb','Phone',300,a?24:12,a?12:6],['Feb','Desktop',200,a?16:28,a?8:14]
-        ])+'<p>Submitted means the server accepted a form. The reader still has to confirm.</p>'],
-      count: ['Email reconciliation','Did reporting lose confirmations?',
-        table(['Month','New confirmed IDs','In dashboard','Unmatched'],[['Jan',20,20,0],['Feb',20,20,0]])+'<p>Same cutoff and signup cohort in both systems. Every email-list ID matches one report row.</p>'],
+        ])+'<p>A visit can lead to an accepted form, then an email confirmation. For each device, compare submitted forms per visit first, then confirmations per submitted form.</p>'],
+      count: ['Email reconciliation','Does the dashboard agree with the email list?',
+        table(['Month','New confirmed IDs','In dashboard','Unmatched'],[['Jan',20,20,0],['Feb',20,20,0]])+'<p>Each ID is one new reader. The two systems cover the same signup period. Every confirmed ID has one matching dashboard row.</p>'],
       posts: ['Social calendar','Which format earned the reach?',
         table(['Format','Jan reach by post','Feb reach by post','Follows Jan / Feb'],[
           ['Carousel','1,000 and 800','1,200 and 1,000','9 / 13'],['Image','1,600','1,400','12 / 8']
-        ])+'<p>Post reach can double-count people across posts. There are no subscriber IDs on this sheet.</p>'],
+        ])+'<p>Reach counts accounts that saw each post. An account may see several posts. This sheet counts social follows but cannot show which followers joined the newsletter.</p>'],
       edit: ['Change history','What went live during February?', a
         ?'<p>Feb 1 · The editor added a social link to the lunch map. No form release was logged that month.</p>'
         :'<p>Feb 1 · The web team rolled out a new phone layout for the signup page. Desktop kept the previous layout.</p>']
@@ -144,12 +220,12 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     const a=s.run==='A'
     return {
       mix: a
-        ? 'February rates were 6% for search and 2% for social. At January’s 75/25 visit split, 375 × 6% + 125 × 2% = 25 expected confirmations, or 5%. Actual February had 20.'
-        : 'February rates were 4.5% for search and 2% for social. At January’s 75/25 split, 375 × 4.5% + 125 × 2% = 19.375 expected confirmations, or 3.875%. Actual February had 20.',
+        ? 'Split 500 visits like January, 75% search and 25% social. Apply February’s rates. 375 × 6% + 125 × 2% = 25 expected confirmations (5%). February actually had 20.'
+        : 'Split 500 visits like January, 75% search and 25% social. Apply February’s rates. 375 × 4.5% + 125 × 2% = 19.375 expected confirmations (3.875%). This is an estimate. February actually had 20.',
       phone: a
-        ? 'On the archived February page, three narrow phone trials and three desktop trials all reached the confirmation email. Those six trials cover two layouts.'
-        : 'On the archived February page at 360 px wide, a banner covers Submit in all three trials. On desktop all three trials reach the email. No count of historical blocked visits is available.',
-      count:'All 40 accepted forms each month have delivery records. Each month 20 new confirmed IDs match 20 dashboard rows one to one. No unmatched confirmations.'
+        ? 'All three tests on a narrow phone and all three on a computer received the confirmation email. We tested two screen layouts.'
+        : 'On a phone screen 360 pixels wide, a banner covered Submit in all three tests. All three computer tests received the email. We cannot count how many visitors actually encountered this problem in February.',
+      count:'In each month, all 40 submitted forms led to delivered emails. All 20 confirmed readers had exactly one matching dashboard row. No confirmations were missing.'
     }[s.probe]
   },
   evidence(s){
@@ -161,53 +237,55 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     const strong=s.probe===target || (target==='mix' && s.files.includes('mix'))
     const supported=s.cite==='probe' ? s.probe===target : target==='mix' && s.cite==='mix'
     const lead = s.final==='open'
-      ? (strong?'You kept the question open. Name the strongest clue you already had.':'Holding judgment fits a limited file. What would you request next?')
+      ? (strong?'You wanted more evidence. Which clue already helped narrow the options?':'Your files leave the cause open. Which check would you request next?')
       : s.final!==target
       ? 'Your explanation misses the strongest clue in the full file. What evidence would have challenged it?'
       : supported
-      ? 'Your citation supports the leading explanation. Keep its limits visible.'
-      : 'Your hunch matches the reveal. Your chosen citation alone cannot establish that explanation.'
+      ? 'Your chosen evidence supports this explanation. What question remains?'
+      : 'You picked the leading explanation. Which extra observation in the full case supports it more directly than your chosen evidence?'
     const next={
-      buy:'Buying now repeats an untested assumption. The aggregate rate cannot guarantee four more readers.',
+      buy:'At 4%, another 100 visits might bring four readers. What could make the next group behave differently?',
       mix:target==='mix'?'Compare matched offers with a spending cap and count new confirmed readers per dollar.':'Source tests risk sending people to a blocked form. Verify the fix first.',
-      phone:target==='phone'?'Retest the failing width and a desktop control before resuming promotion.':'What failure did you reproduce? Check the change in traffic shares first.',
-      count:'The ID match leaves no missing confirmations in this extract. Check a different step.',
+      phone:target==='phone'?'Test the repaired form on the same narrow phone and a computer before buying ads.':'The tests worked on both screens. Compare where the visits came from first.',
+      count:'Every confirmation matches a report row. Which earlier step would you check?',
       open:'Set a deadline and name the evidence that would release the budget.'
     }[s.move]
-    return [lead,next,s.limit==='scope'?'State the most important remaining uncertainty.':'The data establish neither a single cause nor future performance. Rewrite the claim.']
+    return [lead,next,s.limit==='scope'?'State one remaining uncertainty.':'Rewrite your claim. The data cannot prove a sole cause or guarantee future results.']
   },
   finding(s){
     return s.run==='A'
-      ? 'Search stayed at 6% and social at 2%. Search fell from 75% to 50% of visits. The weighted average explains the one-point drop arithmetically. A different purchase could attract different people.'
-      : 'Search fell from 6% to 4.5% despite its traffic share rising from 75% to 80%. A 360 px banner blocks Submit. That reproducible defect deserves repair. The lost reader count is unknown.'
+      ? 'Search visitors confirmed at 6% and social visitors at 2% in both months. Search supplied 75% of visits, then 50%. More visits came from the lower-rate source. That accounts for the one-point drop.'
+      : 'Search provided 75% of visits, then 80%, but its confirmation rate fell from 6% to 4.5%. A banner blocked Submit on a narrow phone. Fix it and retest. We cannot count lost readers.'
   },
   view(s){
     const docs=this.filesFor(s)
-    if(s.step===0) return heading('What changed per visit?','Use new confirmed readers divided by visits. Each monthly cohort had the same time to confirm. Choose your assigned file, or start with A.')
+    if(s.step===0) return heading('How many people confirmed per 100 visits?','Divide confirmations by visits for each month, then multiply by 100. Both groups had the same time to confirm.')
       +table(['Month','Visits','New confirmations'],[['January',400,20],['February',500,20]])
       +grid(field('jan','January rate (%)','','number','Enter a percentage'),field('feb','February rate (%)','','number','Enter a percentage'))
-      +grid(select('run','Case file',[['A','File A'],['B','File B']],'A'),select('first','Working explanation',this.options(this.leads)))
+      +select('run','Choose your assigned case. Use A if working alone.',[['A','Case A'],['B','Case B']],'A')
+      +select('first','What might explain the change? You can revise this later.',this.options(this.leads))
       +actions(btn('start','Open the investigation'))
-    if(s.step===1) return heading('Which two files would you open?', 'Every file costs one of two requests. A click opens it immediately. Write down what you hope to find before each click.')
-      +metrics([['File',s.run],['Your rates',s.jan+'% → '+s.feb+'%'],['Requests left',2-s.files.length]])
-      +note('Check your math. 20 ÷ 400 = 5%. 20 ÷ 500 = 4%. That’s down one percentage point, or 20% relative to January.','info')
+    if(s.step===1) return heading(s.files.length===2?'What do your files show?':'Which files could test your first idea?', 'Your first idea · '+this.leads[s.first])
+      +metrics([['Case',s.run],['Your rates · Jan to Feb',s.jan+'% → '+s.feb+'%'],['Requests left',2-s.files.length]])
+      +note('January · 20 ÷ 400 × 100 = 5%. February · 20 ÷ 500 × 100 = 4%. That’s one fewer confirmation per 100 visits. The drop is 1 percentage point, or 1 ÷ 5 = 20% of January’s rate.','info')
       +this.evidence(s)
-      +(s.files.length===2 ? actions(btn('filed','Choose a diagnostic')) : grid(...Object.keys(docs).filter(k=>!s.files.includes(k)).map(k=>choice('file-'+k,docs[k][0],docs[k][1]))))
-    if(s.step===2) return heading('You have time for one check.', 'Choose the check that could most change your advice. Write what you expect on paper first.')
+      +(s.files.length===2 ? actions(btn('filed','See the three tests')) : grid(...Object.keys(docs).filter(k=>!s.files.includes(k)).map(k=>choice('file-'+k,docs[k][0],docs[k][1]))))
+    if(s.step===2) return heading('You have time for one test.', 'Pass the device to a teammate. Which test would help settle a disagreement?')
       +grid(...Object.keys(this.checks).map(k=>choice('test-'+k,this.checks[k],{
-        mix:'Hold February’s channel rates fixed and change the visit shares.',
-        phone:'Make three test attempts on each archived February layout.',
-        count:'Compare accepted forms, delivery and unique confirmations.'
+        mix:'Keep February’s 500 visits and signup rates. What if search and social sent the same proportions of visitors as in January?',
+        phone:'Try signing up three times on a narrow phone and three times on a computer using a saved copy of February’s page.',
+        count:'Follow visitors from accepted forms to delivered emails. Match each confirmed reader to the dashboard.'
       }[k])))+this.evidence(s)
-    if(s.step===3) return heading('The editor is waiting.', 'Write two sentences on paper. Which observation matters most? What could still be wrong? Then send your team’s decision to the simulated editor.')
+    if(s.step===3) return heading('What should the editor do next?', 'Your first idea · '+this.leads[s.first]+'. Keep it or choose a different explanation below.')
       +panel(this.checks[s.probe],'<p>'+this.checkResult(s)+'</p>')
-      +grid(select('final','Current explanation',this.options(this.leads)),select('cite','Evidence you would cite',[['','Choose one'],...s.files.map(k=>[k,docs[k][0]]),['probe',this.checks[s.probe]]]))
-      +select('move','Next action',this.options(this.moves))
-      +select('limit','Statement you will defend',this.options(this.limits))
+      +select('final','What do you think happened now?',this.options(this.leads))
+      +select('cite','Which file or test best supports that choice?',[['','Choose one'],...s.files.map(k=>[k,docs[k][0]]),['probe',this.checks[s.probe]]])
+      +select('move','What should the editor do about buying more visits?',this.options(this.moves))
+      +select('limit','How certain can your team be?',this.options(this.limits))
       +actions(btn('lock','Lock the decision and open all files'))+this.evidence(s)
     return heading('Would you change your advice?', this.finding(s))
-      +panel('Your call · '+this.moves[s.move],this.review(s).map(t=>'<p>'+t+'</p>').join(''))
-      +note('Compare your case with a team that opened the other file. Underline a fact that the monthly totals could never have told you.','info')
+      +panel('Your advice · '+this.moves[s.move],'<p><strong>First idea</strong> · '+this.leads[s.first]+'<br><strong>After investigating</strong> · '+this.leads[s.final]+'<br><strong>Evidence</strong> · '+(s.cite==='probe'?this.checks[s.probe]:docs[s.cite][0])+'</p>'+this.review(s).map(t=>'<p>'+t+'</p>').join(''))
+      +note('Compare case '+s.run+' with a team that worked on case '+(s.run==='A'?'B':'A')+'. If you’re working alone, save this report and replay the other case. Why can identical monthly totals lead to different advice?','info')
       +panel('Phone check','<p>'+this.checkResult({...s,probe:'phone'})+'</p>')
       +panel('Mix check','<p>'+this.checkResult({...s,probe:'mix'})+'</p>')
       +Object.values(docs).map(d=>panel(d[0],d[2])).join('')
@@ -216,8 +294,8 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   act(s,id,v){
     if(s.step===0 && id==='start'){
       const valid=x=>typeof x==='string'&&x.trim()!==''&&Number.isFinite(+x)&&+x>=0&&+x<=100
-      if(!valid(v.jan)||!valid(v.feb))return 'Enter both rates as numbers from 0 to 100.'
-      if(!['A','B'].includes(v.run)||!Object.hasOwn(this.leads,v.first))return 'Pick a file and a working explanation.'
+      if(!valid(v.jan)||!valid(v.feb))return 'Enter both percentages as numbers from 0 to 100. Leave out the % sign.'
+      if(!['A','B'].includes(v.run)||!Object.hasOwn(this.leads,v.first))return 'Choose your case and a first explanation. “I need more evidence” is an option.'
       Object.assign(s,{jan:+v.jan,feb:+v.feb,run:v.run,first:v.first})
     }else if(s.step===1&&id.startsWith('file-')){
       const k=id.slice(5)
@@ -229,7 +307,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
     }else if(s.step===2&&id.startsWith('test-')&&Object.hasOwn(this.checks,id.slice(5))){
       s.probe=id.slice(5)
     }else if(s.step===3&&id==='lock'){
-      if(!Object.hasOwn(this.leads,v.final)||![...s.files,'probe'].includes(v.cite)||!Object.hasOwn(this.moves,v.move)||!Object.hasOwn(this.limits,v.limit))return 'Choose an explanation, citation, action and limit.'
+      if(!Object.hasOwn(this.leads,v.final)||![...s.files,'probe'].includes(v.cite)||!Object.hasOwn(this.moves,v.move)||!Object.hasOwn(this.limits,v.limit))return 'Fill all four menus. Select your explanation, evidence, advice and level of certainty.'
       Object.assign(s,{final:v.final,cite:v.cite,move:v.move,limit:v.limit})
     }else if(s.step!==4||id!=='close')return 'Use the current step.'
     s.step++
@@ -298,26 +376,49 @@ function route(){
 }
 function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
 function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function vocabulary(l){
+ return '<details class="tutor vocab"><summary>Words used in this case</summary><dl>'+l.terms.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl></details>'
+}
+function brief(l){
+ return '<dl class="purpose">'+[['Your role',l.role],['Your goal',l.goal],['On your paper',l.deliver]].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>'
+}
+function intro(l){
+ return heading(esc(l.hook),esc(l.intro))+brief(l)+
+ '<section class="paper"><div class="eyebrow">Start on paper · 1 minute</div><h3>'+esc(l.predict)+'</h3><p>Everyone writes a first answer by hand without AI. Keep it visible. Compare answers with your team, then choose one person to operate the device. A different person will explain the decision.</p></section>'+
+ actions(btn('_start','Begin the case →'),btn('_sheet','Print blank worksheet','secondary'))+
+ '<p class="tip">No printer? Use a blank sheet. Use only fictional details on screen. Your instructor will review your reasoning.</p>'+vocabulary(l);
+}
+function guidedView(l,s){
+ const [task,hint,check]=l.guide(s);
+ const guest=(key==='checkout'&&[1,3].includes(s.step))||(key==='search'&&[2,4].includes(s.step)&&!s.tries[s.drafts.length-1]?.hesitate);
+ const tools='<aside class="cue" aria-label="Step instructions"><div><b>What to do now</b><p>'+esc(task)+'</p></div>'+
+ '<div class="toolrow"><details class="tutor"><summary>Walk me through it</summary><div class="showhow"><p>'+esc(hint)+'</p>'+(check?'<p><strong>Before you continue</strong><br>'+esc(check)+'</p>':'')+'</div></details>'+
+ (guest?'':vocabulary(l)+'<details class="tutor"><summary>Review the brief</summary><p>'+esc(l.intro)+'</p>'+brief(l)+'</details>')+'</div></aside>';
+ const screen=l.view(s),pos=screen.indexOf('</h2>');
+ return pos<0?tools+screen:screen.slice(0,pos+5)+tools+screen.slice(pos+5);
+}
+function reportView(l,s){
+ return heading('Your decision record','The table shows what your team chose and what happened. Compare it with your first answer on paper.')+
+ '<div class="record">'+l.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+
+ '<section class="note finish"><strong>Now put the device down</strong><p>Write “At first I thought ___. When I saw ___, I decided ___ because ___.” You may keep your first decision if you can defend it.</p><b>Apply it to your blog</b><p>'+esc(l.debrief)+'</p></section>'+
+ '<p class="tip">To keep this run, select Print / Save PDF and choose Save as PDF in the print window. Open the saved file to check it. This site does not submit your work. Playing again clears this run.</p>'+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+}
+
 function draw(){
  const end=s.step===lab.stages.length,start=s.step<0;
  document.title=lab.title+' • MARK 4360';
  $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
  const steps=['Brief',...lab.stages,'Record'];
  let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
- let inner;
- if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
- '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
- else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
- '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
- actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
- else inner=lab.view(s);
- $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const inner=start?intro(lab):end?reportView(lab,s):guidedView(lab,s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STEP '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Practice only · Work stays in this browser':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
  const form=$('form');form.onsubmit=e=>e.preventDefault();
  for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
  form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
 }
 function sheetMarkup(k,L){
- const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches or longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-id]');if(!b||!key)return;
@@ -350,7 +451,7 @@ document.addEventListener('click',e=>{
  s=copy;
  }
  draft={};if(id!=='_start')save();draw();
- if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+ if(oldStep===s.step&&$('form').querySelector('.cue')&&['A','B','C','preview'].includes(id)){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('clearDialog'))$('clearDialog').querySelector('button').click()});
 window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));

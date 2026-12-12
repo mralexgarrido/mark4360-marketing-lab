@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The Community Manager Simulator | MARK 4360</title><meta name="description" content="A couple left that question under a sunset portrait. You run the inbox for a fictional McAllen photographer with room for 12 personal responses this week and 25 new threads.">
-<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#303033">
+<title>The Community Manager Simulator | MARK 4360</title><meta name="description" content="A couple left that question under a sunset portrait. You run the inbox for a fictional McAllen photographer with room for 12 personal responses this week and 25 new threads.">
+<style>:root{--ink:#303033;--brand:#cb4900;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#cb4900;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
 button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
@@ -80,45 +80,106 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
 @media print{
  body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
  .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
- main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
  .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
  h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
  body.sheet main{display:none}body.sheet #handouts{display:block}
  .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
  .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
- .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:19pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
 }
+:root{--ink:#303033;--slate:#515156;--line:#d4d4d7;--brand:#cb4900;--orange:#cb4900;--tint:#fff3ea;--fog:#f6f6f6;--green:#414146;--oncream:#943400}
+header{background:#303033;border-top:4px solid var(--brand)}.brand b{letter-spacing:.055em}.brand span{color:white}
+.brand{gap:14px}.brand span{border-color:#929296;letter-spacing:.02em}
+.rail .stamp,.stamp,.note.warn,.choice.chosen{color:var(--oncream);background:var(--tint)}.note{color:#303033;background:#f6f6f6;border-left-color:#646469}.note.good{background:#f3f5f3;border-color:#4b6351}.note.warn,.paper,.cue{border-left:4px solid var(--brand)}
+.note.warn,.note.good{color:#303033}.rail .eyebrow,.hero .eyebrow,li[aria-current=step],.hero aside span,.paper .eyebrow,.builders a:hover,.quiet:hover,.handhead{color:var(--oncream)}
+.rail .done span{background:#f1f1f2;color:#333;border-color:#a0a0a4}
+.rail li[aria-current=step] span{background:var(--brand);color:white}.metrics>div,th{background:#f2f2f3}.metrics span,.lead,.choice span span{color:#46464b}
+button:focus-visible,summary:focus-visible,a:focus-visible,select:focus,input:focus,textarea:focus{outline:3px solid #8b3300;outline-offset:3px}header a:focus-visible,header button:focus-visible{outline-color:white}
+.workspace{margin-top:28px;gap:3.4%}.work{padding:clamp(18px,2.5vw,34px)}.activity{margin-bottom:17px}.paper{padding:16px 19px;margin:18px 0;background:#fff6ef}.paper h3{font-size:20px}
+.purpose{margin:12px 0}.purpose>div{display:grid;grid-template-columns:8em 1fr;gap:8px;border-top:1px solid #e6e6e6;padding:9px 0}.purpose dt,.vocab dt{font-weight:700}.purpose dd,.vocab dd{margin:0}
+.cue{background:#fff6ef;padding:13px 17px 6px;border-radius:0 10px 10px 0;margin:14px 0 17px}
+.cue>div>b{font-size:14px;color:var(--oncream)}.cue>div>p{margin:2px 0 5px;font-weight:550;line-height:1.4}
+.toolrow{display:flex;align-items:flex-start;gap:0 18px;flex-wrap:wrap}.tutor{font-size:15px;max-width:100%}
+.tutor summary{font-weight:650;cursor:pointer;color:#853000;padding:10px 2px;min-height:44px}
+.tutor summary:hover{text-decoration:underline}.toolrow .tutor[open]{flex:1 0 100%}.tutor[open]>summary{border-bottom:1px solid #e9d7cb}
+.tutor>dl{margin:0 0 10px}.vocab dl>div{padding:9px 0;border-bottom:1px solid #dedede}
+.tutor[open] .purpose>div{border-color:#e2d7cf}.tutor[open] .purpose>div:first-child{border:0}
+.showhow{line-height:1.5;padding:2px 0}.showhow>p{margin:10px 0}.finish p{margin:3px 0 9px}.finish p:last-child{margin-bottom:0}
+.tip{font-size:15px;color:var(--slate);margin:15px 0 4px}.autosave{font-size:13px}.actions+.tip{margin-top:16px}.quiet{color:#923300}
+label select{color:#303033}.choice b{text-wrap:pretty}.rail p{font-size:15px}.scroll:focus-visible{outline-color:#893100}
+.rail .eyebrow{letter-spacing:.045em}.shelf+div h2{color:var(--ink)}.tile .foot{color:#a73a00}
+@media(max-width:610px){.purpose>div{display:block;padding:8px 0}.purpose dt{font-size:14px;margin-bottom:2px}.cue{padding:13px 12px 8px}.toolrow{gap:0 10px}.toolrow .tutor{width:100%}.tutor summary{padding:10px 0}.rail .eyebrow{font-size:11px}.workspace{margin-top:15px}.paper{padding:14px}.brand span{display:none}.actions{margin-top:16px}}
+@media print{.cue,.tutor,.tip,.autosave{display:none!important}.work{padding:0}.workspace{margin:0}.record>div{font-size:10pt;padding:4.6pt 0}.note.finish{margin:7pt 0 0;font-size:10pt;line-height:1.24}.finish p{margin:2pt 0 5pt}.rail p{font-size:10pt}.rail:before{content:'MARK 4360   /   2027   /   ';color:#863000}}
 </style></head><body>
 <a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
-<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<header><div class="wrap"><div class="brand"><b>MARK 4360</b><span>Marketing Lab</span></div><nav id="tools"></nav></div></header>
 <main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
-<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<footer class="wrap"><strong>MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
 <div id="handouts"></div>
 <script>const labs={inbox:(()=>{const lab = {
  title:'The Community Manager Simulator', module:'02', scenario:'Luz del Valle Weddings · McAllen',
- hook:'Is October open?',
- intro:'A couple left that question under a sunset portrait. You run the inbox for a fictional McAllen photographer with room for 12 personal responses this week and 25 new threads.',
- minutes:23, predict:'Write what a missing public reply tells you, what it leaves unknown and one question you would ask the owner.',
+ hook:'“Is October open?”',
+ intro:'A couple asked about wedding photography under a sunset portrait. You see no public answer. This week, 25 more conversations arrive. The studio has time for 12 personal replies.',
+ role:'You manage Instagram comments and private messages for a wedding photographer in McAllen.',
+ goal:'Find couples whose dates are available while helping clients who already hired the studio.',
+ deliver:'Keep your first observation, two sample replies, your priority decisions, both inquiry rates and a recommendation on paper.',
+ minutes:23, predict:'Write what you know from the missing public reply, what you cannot tell and one question for the owner.',
+ terms:[
+  ['Gallery','A collection of wedding photos. In the inbox, A and B identify two galleries from your own studio.'],
+  ['Inquiry','A potential customer’s question about hiring the studio. Nobody has agreed to hire the photographer yet.'],
+  ['Thread','One conversation. Each letter and number, such as A1, identifies a different conversation.'],
+  ['DM','Direct message. It goes to the recipient privately. A public comment can be seen by other visitors.'],
+  ['Reply slot','Time for one personal response. You have 12 for the entire week. A drafted reply reserves a slot. Sending it uses that slot.'],
+  ['Queue','The list of conversations waiting for a decision. Leaving a message here uses no reply slot.'],
+  ['Handoff','Giving someone else responsibility for the next step. Note who will follow up and when.'],
+  ['Match','An inquiry you handled appropriately whose requested Saturday was open when checked. Only the owner can book a date.'],
+  ['Inquiry rate','The percentage of gallery visits that led to inquiries. Divide inquiries by visits for that gallery and multiply by 100.']
+ ],
+ guide(s){
+  if(s.step===0)return ['Write two observations on paper. Choose one statement on screen to turn in to the studio owner.',
+   'Try “On this page I see ___.” If you need to fill in something that happened off the page, label it a guess.',
+   'Your choice locks immediately. The studio’s private activity appears next.'];
+  if(s.step===1)return ['Write a public reply of 25 words or fewer. Then select what your team will do on the post.',
+   'Imagine another couple reading this post tomorrow. What could they do next? Write the words they would see, even if your team decides to keep the original exchange private.',
+   'The selection locks when you click. This one public decision is separate from your 12 replies.'];
+  if(s.step===4)return ['Calculate each gallery’s inquiry rate on paper. Then select the next post or ask for a fairer test.',
+   'For example, 6 inquiries from 120 visits gives 6 ÷ 120 × 100 = 5%. Use all inquiries for this calculation, even the ones still waiting.',
+   'Which gallery brought more inquiries? Which had the higher rate? Explain how your own choices affected the number of matches.'];
+  const w=s.step===3, t=this.tally(s), left=12-t.cost;
+  if(s.focus){
+   const current=s.draft[s.focus]||'wait', paid=!['wait','flag'].includes(current);
+   return ['Read '+s.focus+' and choose one response plan below. Your choice saves a draft and returns you to the list.',
+    'Read the message as the person who wrote it. Are they choosing a date, waiting for help with a purchase, or asking in public? Look for an exact Saturday before using the calendar.',
+    paid?'One slot is already set aside for this draft. Replacing one reply with another uses the same slot.':'Waiting and filtering use no slots. A reply or referral uses one. Reopen this ID to edit before sending.'];
+  }
+  if(s.review)return ['Check the plans in the table. Edit anything you want to change before sending this shift.',
+   'Read one reply aloud. Does it promise anything the owner has not confirmed? Look at which people still have no answer.',
+   w?'Closing the week locks Thursday’s plans and takes you to the results.':'Sending locks Monday’s actions. Only waiting messages and unused slots carry over to Thursday.'];
+  return ['Select a message ID in the first column to draft a reply. When ready, choose Review shift.',
+   'Compare the urgency of two requests. Write which one you would handle first and why. A customer can have a problem even if they are not asking about a new wedding.',
+   left?(w?'Read Monday’s results and compare the new calendar before reusing an earlier plan.':'For example, using five personal replies on Monday leaves seven for Thursday. Filtering spam uses none.'):(this.cost(s.draft)?'All slots are taken. Reopen a draft and leave it waiting to free a slot.':'No personal replies remain. You can still filter spam, leave messages waiting and review this shift.')];
+ },
  stages:['The post','Public reply','Monday','Thursday','Handoff'],
  init:()=>({claim:'',pin:'',draft:{},sent:{},focus:'',review:false,pick:''}),
  debrief:'A reader asks for a recommendation under your blog post. What could you answer publicly, what needs a private conversation, and what would you count next week?',
  open:[['Oct 2','Oct 16','Oct 23','Nov 6','Nov 13'],['Oct 2','Oct 23','Oct 30','Nov 6','Nov 13']],
  claims:{seen:'No reply is visible.',ignore:'The studio ignored them.',sent:'A private message surely went out.'},
  pins:{
-  form:['Link the private date form','The next couple can check a date without sharing details publicly.'],
-  dm:['Keep it private','The first couple has help. Future visitors still have to figure out how to check a date.'],
+  form:['Link the private date form','Future visitors can send dates privately for the owner to check.'],
+  dm:['Keep the exchange private','The first couple has help. Future visitors still have to figure out how to check a date.'],
   yes:['Pin “All October dates available!”','The calendar contradicts this claim. Give the owner a correction for the post.'],
   ask:['Ask for contact details in public','The couple declines to post personal information. Replace this request with a private route.']
  },
  moves:{
-  fit:['Invite privately','Share the current opening and next step without promising a hold.'],
-  alt:['Offer alternatives','Explain privately that the requested date is full and offer another date.'],
+  fit:['Invite privately','Say the date is currently open and invite a call. The date stays open to others.'],
+  alt:['Offer alternatives','Explain privately that the requested date is full and offer another Saturday.'],
   clarify:['Ask for the date','Request the missing Saturday privately.'],
-  support:['Route to client services','Send a private acknowledgment and assign the issue to the client lead.'],
+  support:['Route to client services','Reply privately and give the problem to the person who helps existing clients.'],
   route:['Reply in public','Point to the private form for dates or the vendor page for partnerships.'],
-  promise:['Promise a booking','Tell this person the date is theirs.'],
+  promise:['Promise a booking','Tell this person privately that the date is theirs.'],
   flag:['Filter as spam','Remove from the active queue. No personal reply.'],
-  wait:['Leave queued','Keep the message for later.']
+  wait:['Leave waiting','Save the conversation for later without replying.']
  },
  // [id, message, date or category, optional date supplied by a follow-up]
  rows:[
@@ -130,7 +191,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   ['A3','We picked a November Saturday. Could you send pricing?','clarify','Nov 13'],
   ['A4','Oct 30 is the only date the chapel has. Is it open?','Oct 30'],
   ['B2','We need a photographer for Nov 6. Do you travel to Mission?','Nov 6'],
-  ['X3','Spam · Guaranteed 5,000 followers. Pay today!','flag'],
+  ['X3','DM · Guaranteed 5,000 followers. Pay today!','flag'],
   ['A5','Our families can make Nov 20. Could we meet?','Nov 20'],
   ['B3','We have a Saturday date. Can we see your packages?','clarify','Oct 9'],
   ['A6','Oct 2 reception in McAllen. Can we schedule a call?','Oct 2'],
@@ -142,7 +203,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   ['X5','Comment · I am a florist. Where do you take partnership requests?','route'],
   ['B6','We chose a fall Saturday. May I request a quote?','clarify','Oct 30'],
   ['A9','Is Oct 9 open for a courthouse wedding?','Oct 9'],
-  ['X6','Spam · Buy a verified badge from us in five minutes!','flag'],
+  ['X6','DM · Buy a verified badge from us in five minutes!','flag'],
   ['B7','Our venue confirmed Oct 2. Are you available?','Oct 2'],
   ['A10','Is there time to discuss Nov 6?','Nov 6'],
   ['X7','Client DM · Our invoice lists the wrong package. Who can check?','support'],
@@ -157,12 +218,12 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
  outcome(row,r){
   const correct=this.approved(row,r.wave);
   if(r.action!==correct){
-   if(r.action==='flag')return 'Wrongly filtered. Recover the thread.';
-   if(r.action==='promise')return 'Unauthorized promise. Ask the owner to correct it.';
-   return 'Mismatch. '+this.moves[correct][1];
+   if(r.action==='flag')return 'A real request was filtered. Add recovery to the owner’s follow-up list on paper.';
+   if(r.action==='promise')return 'Only the owner can book a date. Include a correction in your handoff.';
+   return 'Reconsider this plan. '+this.moves[correct][1];
   }
   if(correct==='clarify')return 'They replied with '+row[3]+'. '+(r.hit?'Open when checked. Owner to follow up.':'Full. Owner to offer alternatives.');
-  return {fit:'Open when checked. Inquiry routed.',alt:'Full. Another Saturday offered.',support:'Client lead assigned. Resolution pending.',flag:'Spam filtered.',route:'A public next step is visible.'}[correct];
+  return {fit:row[2]+' was open. Owner to follow up.',alt:row[2]+' was full. Another Saturday offered.',support:'Client services received the request. Still unresolved.',flag:'Spam filtered.',route:'Other visitors can now see where to send requests.'}[correct];
  },
  tally(s){
   const results=Object.values(s.sent);
@@ -181,46 +242,45 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
  },
  view(s){
   const t=this.tally(s);
-  if(s.step===0)return heading('What did you actually see?','Last Friday’s Instagram posts are still public. The private log is closed for now.')+
+  if(s.step===0)return heading('What did you actually see?','Compare last Friday’s public Instagram posts. Only the studio can see its private messages.')+
    grid(panel('Our gallery','<p>Sunset wedding portrait</p><blockquote>“Is October open?”</blockquote><small>No replies visible</small>'),
    panel('Another McAllen studio','<p>Full venue gallery</p><blockquote>“Check your date.”</blockquote><small>Inquiry form linked</small>'))+
-   note('Write two observations on paper. Select the statement you would put in a client report.','info')+
+   '<h3>Which statement can you support from these posts?</h3>'+
    actions(...Object.entries(this.claims).map(([k,x])=>btn(k,x,'secondary')));
-  if(s.step===1)return heading('The private log opens','Last Friday, 4:12 p.m. The studio sent the couple a date form privately. That archived exchange is outside this week’s queue.')+
-   note(s.claim==='seen'?'You reported what was visible.':'You inferred more than the public post showed. Even a correct guess needs evidence.',s.claim==='seen'?'good':'warn')+
-   panel('The owner’s brief','<p>Find inquiries for open fall Saturdays. Only the owner can confirm bookings. Our profile has a private form and a vendor page.</p>')+
-   '<p>Write a public response of 25 words or fewer by hand. What will future visitors see? This one-time profile edit is free.</p>'+
-   grid(...Object.entries(this.pins).map(([k,a])=>choice(k,a[0],{form:'Share the path for everyone.',dm:'Leave the post unchanged.',yes:'Try to drive more inquiries.',ask:'Request a phone number in the thread.'}[k])));
+  if(s.step===1)return heading('The private log opens','Last Friday at 4:12 p.m., the studio privately sent the couple a form to request a date check. This earlier conversation is separate from this week’s 25 messages.')+
+   note('You chose “'+this.claims[s.claim]+'” '+(s.claim==='seen'?'You reported what was visible.':s.claim==='sent'?'Your guess was right. What evidence did you have before opening the log?':'The private log changes that conclusion.'),s.claim==='seen'?'good':'warn')+
+   panel('The owner’s request','<p>Find couples interested in available fall Saturdays. Only I can confirm a booking. Our profile links to a private date form and a page for business partnerships.</p>')+
+   grid(...Object.entries(this.pins).map(([k,a])=>choice(k,a[0],{form:'Give every visitor the link in a public reply.',dm:'Leave the post unchanged.',yes:'Keep that claim at the top of the comments.',ask:'Request a phone number under the photo.'}[k])));
   if(s.step===4)return heading('Which gallery deserves another week?','You can fund one more post or request a fairer test. Check the handoff before deciding.')+
    metrics([['Personal replies',t.cost+' / 12'],['Open when checked',t.hits.length],['Client handoffs',t.clients.length+' / 3'],['Still queued',t.waiting]])+
    panel('Thursday outcomes',this.log(s,1))+
    panel('Monday outcomes',this.log(s,0))+
-   note('Threads needing review for an incorrect action: '+t.errors+'. Waiting IDs: '+(this.rows.filter(([id])=>!s.sent[id]).map(r=>r[0]).join(', ')||'none')+'. Name an owner and next check on paper.','info')+
+   note('<strong>Needs a correction</strong> · '+(Object.keys(s.sent).filter(id=>!s.sent[id].ok).join(', ')||'None')+'<br><strong>Still waiting</strong> · '+(this.rows.filter(([id])=>!s.sent[id]).map(r=>r[0]).join(', ')||'None')+'<br>On paper, name who will follow up on the most urgent open issue and when.','info')+
    table(['Gallery','Visits','Inquiries','Matched in your run'],[['A',200,10,t.a],['B',80,8,t.b]])+
-   '<p>A match is an inquiry you verified against an opening at the time of your response. Several couples can ask about one date. No bookings were made here. You chose whom to check.</p>'+
-   note('Calculate both inquiry rates by hand. Defend your next post and name one limitation.','info')+
+   '<p>A match means the date was open when your team responded appropriately. Several couples can ask about one date. The owner still has to book it.</p>'+
+   note('These were visits to the inquiry page from each gallery. Write your recommendation and one reason the numbers might change next week. Your selection completes the case.','info')+
    actions(btn('A','Try gallery A'),btn('B','Try gallery B'),btn('both','Request a fairer test','secondary'));
   const w=s.step-2, list=this.queue(s), left=12-t.cost;
-  const status=metrics([['Personal slots left',left],['Threads this shift',list.length],['Matches so far',t.hits.length]])+
+  const status=metrics([['Replies left this week',left],['Actions drafted',Object.values(s.draft).filter(a=>a!=='wait').length],['Open dates matched',t.hits.length]])+
    note('<strong>Open Saturdays · Fall 2027</strong> &nbsp; '+this.open[w].join(' · ')+'. Other fall Saturdays are full. Only the owner confirms.','info');
   if(s.focus){
    const row=list.find(([id])=>s.focus===id);
-   return heading(row[0]+' · '+(row[0][0]==='X'?'Community':'Private inquiry from gallery '+row[0][0]),'Write the actual words for your first private reply on paper. Use a response plan here.')+
+   return heading(row[0]+' · '+(row[0][0]==='X'?(row[1].startsWith('Comment')?'Public comment':'Private message'):'Private inquiry from gallery '+row[0][0]),'Write out the first private reply you plan to send on paper. Omit real names and contact details.')+
     panel('Incoming message','<blockquote>'+row[1]+'</blockquote>')+status+
-    '<p>Choose a plan to save it and return. Each reply or handoff costs one slot. Filtering and waiting are free.</p>'+
+    '<p>Current plan · <strong>'+this.moves[s.draft[s.focus]||'wait'][0]+'</strong>. Each reply or referral uses one slot. Waiting and filtering are free.</p>'+
     grid(...Object.entries(this.moves).map(([k,a])=>choice(k,a[0],a[1],(s.draft[s.focus]||'wait')===k)))+
     actions(btn('back','Back without changes','secondary'));
   }
   const queued=list.filter(([id])=>!s.draft[id]||s.draft[id]==='wait').length;
   const title=w?'Thursday · New requests':'Monday · First shift';
-  return heading(s.review?'Check the handoff':title,w?'A different couple booked Oct 16. Oct 30 reopened. Recheck all waiting requests. The owner handles changes to earlier referrals.':'Twelve personal responses cover both shifts. Thirteen more threads arrive Thursday.')+
+  return heading(s.review?(w?'Review Thursday’s plans':'Review Monday’s plans'):title,w?'Another couple booked Oct 16. Oct 30 reopened. Check the dates on messages you left waiting. The owner handles changes to requests you already sent.':'You have 12 personal replies for the entire week. Today there are 12 messages. Another 13 arrive Thursday.')+
    (!s.review&&!w?note(this.pins[s.pin][1],'info'):'')+status+
    (w&&!s.review?'<details><summary>Read Monday’s outcomes</summary>'+this.log(s,0)+'</details>':'')+
-   '<p>A and B are private gallery inquiries. X covers everything else. Replies and handoffs cost one slot. Spam filtering is free. Leave any thread queued to delay it.</p>'+
+   '<p>A and B identify private requests from our two photo galleries. X marks other messages. Replies and referrals use one slot each. Waiting and filtering use none.</p>'+
    (s.review?note(queued+' waiting. '+(w?'These will need an owner next week.':'You can revisit them Thursday.')+' '+left+' slots remain. Sent actions cannot be undone.','warn'):'')+
    actions(s.review?btn('commit',w?'Close the week':'Send and open Thursday'):btn('review','Review shift'),s.review?btn('back','Edit choices','secondary'):'')+
-   table(['Thread','Message','Plan'],list.map(([id,msg])=>[s.review?id:btn('read'+id,id,'secondary'),msg,this.moves[s.draft[id]||'wait'][0]]))+
-   actions(s.review?btn('revise','Edit this shift','secondary'):btn('check','Check all plans'));
+   table(['ID','Message','Plan'],list.map(([id,msg])=>[s.review?id:btn('read'+id,id,'secondary'),msg,this.moves[s.draft[id]||'wait'][0]]))+
+   actions(s.review?btn('revise','Return to drafts','secondary'):btn('check','Review shift plans'));
  },
  act(s,id,v){
   if(s.step===0&&Object.hasOwn(this.claims,id)){s.claim=id;s.step++;return;}
@@ -232,7 +292,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   if(!s.focus&&!s.review&&id.startsWith('read')&&list.some(row=>row[0]===id.slice(4))){s.focus=id.slice(4);return;}
   if(s.focus&&Object.hasOwn(this.moves,id)){
    const draft={...s.draft,[s.focus]:id};
-   if(this.tally({...s,draft}).cost>12)return 'All 12 replies are allocated. Return to the queue and change an unsent plan to waiting to free a slot.';
+   if(this.tally({...s,draft}).cost>12)return this.cost(s.draft)?'All 12 replies are in use. Go back, reopen an unsent reply and choose Leave waiting to free a slot.':'You used all 12 replies on Monday. Leave this message waiting or filter spam. You can still review and close the week.';
    s.draft=draft;s.focus='';return;
   }
   if(!s.focus&&!s.review&&['review','check'].includes(id)){s.review=true;return;}
@@ -254,7 +314,7 @@ td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height
   const label=id=>this.rows.filter(([k])=>s.sent[k]?.wave===id).map(([k])=>k+' '+this.moves[s.sent[k].action][0]).join(', ')||'None';
   return [
    ['Evidence',this.claims[s.claim]+' The archive showed a private reply.'],
-   ['Profile',this.pins[s.pin].join('. ')],
+   ['Public decision',this.pins[s.pin].join('. ')],
    ['Monday',label(0)],['Thursday',label(1)],
    ['Capacity',t.cost+' of 12 replies. '+t.waiting+' waiting. '+t.errors+' mismatched actions.'],
    ['Service',t.clients.length+' of 3 clients routed. Check '+(['X1','X4','X7'].filter(id=>!t.clients.includes(id)).join(', ')||'back with the client lead')+'.'],
@@ -315,26 +375,49 @@ function route(){
 }
 function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
 function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function vocabulary(l){
+ return '<details class="tutor vocab"><summary>Words used in this case</summary><dl>'+l.terms.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl></details>'
+}
+function brief(l){
+ return '<dl class="purpose">'+[['Your role',l.role],['Your goal',l.goal],['On your paper',l.deliver]].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>'
+}
+function intro(l){
+ return heading(esc(l.hook),esc(l.intro))+brief(l)+
+ '<section class="paper"><div class="eyebrow">Start on paper · 1 minute</div><h3>'+esc(l.predict)+'</h3><p>Everyone writes a first answer by hand without AI. Keep it visible. Compare answers with your team, then choose one person to operate the device. A different person will explain the decision.</p></section>'+
+ actions(btn('_start','Begin the case →'),btn('_sheet','Print blank worksheet','secondary'))+
+ '<p class="tip">No printer? Use a blank sheet. Use only fictional details on screen. Your instructor will review your reasoning.</p>'+vocabulary(l);
+}
+function guidedView(l,s){
+ const [task,hint,check]=l.guide(s);
+ const guest=(key==='checkout'&&[1,3].includes(s.step))||(key==='search'&&[2,4].includes(s.step)&&!s.tries[s.drafts.length-1]?.hesitate);
+ const tools='<aside class="cue" aria-label="Step instructions"><div><b>What to do now</b><p>'+esc(task)+'</p></div>'+
+ '<div class="toolrow"><details class="tutor"><summary>Walk me through it</summary><div class="showhow"><p>'+esc(hint)+'</p>'+(check?'<p><strong>Before you continue</strong><br>'+esc(check)+'</p>':'')+'</div></details>'+
+ (guest?'':vocabulary(l)+'<details class="tutor"><summary>Review the brief</summary><p>'+esc(l.intro)+'</p>'+brief(l)+'</details>')+'</div></aside>';
+ const screen=l.view(s),pos=screen.indexOf('</h2>');
+ return pos<0?tools+screen:screen.slice(0,pos+5)+tools+screen.slice(pos+5);
+}
+function reportView(l,s){
+ return heading('Your decision record','The table shows what your team chose and what happened. Compare it with your first answer on paper.')+
+ '<div class="record">'+l.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+
+ '<section class="note finish"><strong>Now put the device down</strong><p>Write “At first I thought ___. When I saw ___, I decided ___ because ___.” You may keep your first decision if you can defend it.</p><b>Apply it to your blog</b><p>'+esc(l.debrief)+'</p></section>'+
+ '<p class="tip">To keep this run, select Print / Save PDF and choose Save as PDF in the print window. Open the saved file to check it. This site does not submit your work. Playing again clears this run.</p>'+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+}
+
 function draw(){
  const end=s.step===lab.stages.length,start=s.step<0;
  document.title=lab.title+' • MARK 4360';
  $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
  const steps=['Brief',...lab.stages,'Record'];
  let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
- let inner;
- if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
- '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
- else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
- '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
- actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
- else inner=lab.view(s);
- $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const inner=start?intro(lab):end?reportView(lab,s):guidedView(lab,s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STEP '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Practice only · Work stays in this browser':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
  const form=$('form');form.onsubmit=e=>e.preventDefault();
  for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
  form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
 }
 function sheetMarkup(k,L){
- const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches or longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-id]');if(!b||!key)return;
@@ -367,7 +450,7 @@ document.addEventListener('click',e=>{
  s=copy;
  }
  draft={};if(id!=='_start')save();draw();
- if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+ if(oldStep===s.step&&$('form').querySelector('.cue')&&['A','B','C','preview'].includes(id)){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
 });
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('clearDialog'))$('clearDialog').querySelector('button').click()});
 window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));
