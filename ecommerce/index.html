@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The E-Commerce Conversion Lab | MARK 4360</title><meta name="description" content="Run a Friday pickup shop. Two classmates will try to order from your storefront. What they think happened to their money matters as much as the last click.">
+<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
+a{color:inherit;text-underline-offset:4px}button,a{touch-action:manipulation}
+a:focus-visible,button:focus-visible,input:focus,textarea:focus,select:focus,.scroll:focus-visible{outline:3px solid #0075b4;outline-offset:3px}
+.skip{position:absolute;left:0;top:-90px;background:#fff;padding:12px}.skip:focus{top:0}
+.wrap{width:min(1200px,91%);margin:auto}
+header{background:var(--ink);color:white}
+header .wrap,.brand,nav,footer,.shelf,.meta,.foot,.activity,.handhead{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header .wrap{min-height:68px}
+.brand{gap:12px}.brand b{letter-spacing:.04em;font-size:17px}.brand span{border-left:1px solid #526167;padding-left:14px;font-size:14px;color:#cdd9da;letter-spacing:.09em}
+nav a,.topbtn{font-size:14px;font-weight:600}
+main{min-height:78vh;outline:none;padding-bottom:38px}
+.hero{display:flex;gap:44px;align-items:center;justify-content:space-between;padding:46px 0 36px}
+.hero h1{font-size:clamp(45px,6vw,79px);margin:8px 0 14px;letter-spacing:-.064em;line-height:1.05}
+.hero h1 span{color:var(--brand)}.hero p{font-size:18px;color:var(--slate);margin:0;max-width:660px}
+.eyebrow,.meta>span,.activity,.handhead,.wtail,.hero aside span{font:bold 12px/1.4 ui-monospace,Consolas,monospace;text-transform:uppercase;color:var(--brand);letter-spacing:.075em}
+.hero aside{border-left:3px solid var(--orange);padding:4px 0 4px 22px;color:var(--slate);font-size:15px;min-width:250px}
+.hero aside b{display:block;color:var(--ink);font-size:19px;margin:.4em 0 2px}
+.shelf{border-top:1px solid #c7cfcd;padding:18px 0}.shelf>span{font-size:14px;color:var(--slate)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile,.work{border-radius:16px;border:1px solid var(--line);background:white}
+.tile{display:flex;flex-direction:column;text-decoration:none;padding:22px;min-height:276px;transition:box-shadow .16s,border-color .16s}
+.tile:hover{box-shadow:0 6px 22px #1b302813;border-color:var(--brand)}
+.stamp{display:grid;place-items:center;background:#ffebe0;color:var(--brand);width:46px;height:46px;border-radius:14px;flex-shrink:0}
+.meta>span{color:var(--slate);font-size:11px;text-align:right}.tile h2{font-size:23px;letter-spacing:-.038em;margin:20px 0 8px;line-height:1.14}
+.tile p{margin:0 0 20px;color:var(--slate);font-size:15px;line-height:1.4}
+.foot{margin-top:auto;color:var(--brand);font-size:13px;font-weight:700;border-top:1px solid #edf0ef;padding-top:11px}
+.foot strong{font-size:21px;line-height:1}
+footer.wrap{font-size:13px;color:var(--slate);border-top:1px solid var(--line);padding:20px 0 32px}
+.workspace{display:grid;grid-template-columns:minmax(215px,26%) minmax(0,1fr);align-items:start;gap:4%;max-width:1120px;margin:38px auto 14px}
+.rail{padding-top:8px}.rail .stamp{margin-bottom:18px;background:#ffe4d2}
+.rail h1{font-size:clamp(24px,2.6vw,36px);line-height:1.12;letter-spacing:-.04em;margin:8px 0}
+.rail p,.autosave{color:var(--slate);font-size:14px}
+.rail ol{list-style:none;padding:18px 0 0;border-top:1px solid var(--line);margin:23px 0 0}
+.rail li{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--slate);padding:7px 0}
+.rail li span{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;border:1px solid #bdc6c6;font:600 12px ui-monospace,monospace}
+li[aria-current=step]{color:var(--brand);font-weight:750}li[aria-current=step] span{background:var(--brand);color:white;border-color:var(--brand)}.rail .done span{color:var(--green);border-color:#afcdc5;background:#e3f2ed}
+.work{min-width:0;padding:clamp(20px,3vw,40px);box-shadow:0 3px 9px #15272704}
+.activity{padding-bottom:15px;margin-bottom:22px;border-bottom:1px solid var(--line);gap:8px}.activity span:last-child{color:var(--slate);text-align:right}
+h2{margin:0 0 .5em;font-size:clamp(27px,2.8vw,37px);line-height:1.13;letter-spacing:-.04em}h3{font-size:19px;line-height:1.29;margin:.5em 0;letter-spacing:-.02em}
+p{margin:.65em 0 1em}.lead{font-size:18px;line-height:1.5;color:#3a4e54}
+small{font-size:14px}.autosave{font-size:12px;margin:18px 0 0}
+.paper{border-radius:12px;background:#fff5ec;padding:24px;margin:24px 0}
+.paper h3{font-size:22px;margin:.45em 0}.paper p,.panel p:last-child{margin-bottom:0}
+.panel{padding:18px;border-radius:12px;border:1px solid var(--line);margin:14px 0;min-width:0}
+.panel h3:first-child{margin-top:0}
+.note{background:#edf2f4;border-left:4px solid #607c88;padding:14px 17px;margin:16px 0;border-radius:0 8px 8px 0}
+.good{background:#eaf6ee;border-color:var(--green)}.warn{background:#fff0e4;border-color:#cd4e19}
+blockquote{font-size:20px;line-height:1.4;margin:14px 0;padding-left:16px;border-left:3px solid var(--orange);font-family:Georgia,serif}
+button{display:inline-flex;justify-content:center;align-items:center;text-align:center;border:1px solid transparent;border-radius:9px;min-height:46px;padding:11px 17px;font-size:15px;line-height:1.35;font-weight:680;cursor:pointer;background:none}
+.primary{background:var(--brand);color:white}.primary:hover{background:#872c05}.secondary{border-color:#adbab9;background:white}.quiet{color:var(--brand);text-decoration:underline}
+.topbtn{color:white;border-color:#6d7d82;padding:7px 14px;min-height:40px}.topbtn:hover{background:#37494e}
+.secondary:hover,.quiet:hover,.choice:hover{background:var(--tint);border-color:#be6d45}
+.actions,.metrics{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 2px}
+.choice{display:flex;align-items:center;justify-content:space-between;gap:9px;width:100%;background:white;border:1px solid #b8c3c3;padding:16px;border-radius:12px;margin:10px 0;text-align:left;font-size:16px}
+.choice b{font-weight:700}.choice span span{display:block;font-size:15px;font-weight:425;line-height:1.44;color:#45555b;margin-top:4px}
+.choice i{font-style:normal;color:var(--brand);font-size:20px}.choice.chosen{background:var(--tint);border:2px solid var(--brand);padding:15px}
+label{display:block;margin:16px 0;font-weight:650;font-size:15px}
+input,textarea,select{font-weight:425;width:100%;display:block;margin-top:6px;border:1px solid #859697;border-radius:8px;background:white;font-size:16px;padding:11px;min-height:48px}
+textarea{resize:vertical}select,option{white-space:normal;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+.grid>*{margin:0;min-width:0}.grid>.choice{height:100%}
+.metrics{margin:14px 0}.metrics>div{display:flex;flex:1 1 120px;flex-direction:column;padding:14px;background:#f1f5f3;border-radius:10px;min-width:0}
+.metrics span{font-size:13px;color:#425857;font-weight:600}.metrics strong{font-size:21px;letter-spacing:-.03em}
+.scroll{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{width:100%;border-spacing:0;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height:1.35}th{background:#eef3f1;font-size:14px}td{border-top:1px solid #e0e6e3}
+.record>div{display:grid;grid-template-columns:26% 1fr;border-top:1px solid var(--line);gap:12px;padding:10px 0;font-size:15px}.record span{white-space:pre-wrap}
+#handouts{display:none}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{padding:18px}.workspace{gap:3%}}
+@media(max-width:850px){.hero aside{display:none}.workspace{display:block;margin-top:22px}.rail{margin:0 0 17px;padding:0}.rail .stamp{display:none}.rail ol{display:none}.rail p{margin:0}.rail h1{margin:4px 0}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:610px){.brand span{display:none}.brand{gap:6px}.brand b{font-size:14px}.brand svg{width:26px}nav{gap:13px}.topbtn{font-size:13px;padding:4px 11px}.hero{padding:28px 0}.hero p,.lead{font-size:16px}.work{padding:18px}.paper{padding:18px}.paper h3{font-size:19px}.shelf{font-size:15px}.shelf>span{font-size:12px}.tile{min-height:0}.tile h2{margin-top:14px}.grid,.cards{grid-template-columns:minmax(0,1fr)}footer.wrap,.record>div{display:block}.record b,footer.wrap span{display:block}.record b{margin-bottom:4px}.activity{font-size:10px;margin-bottom:15px}.actions>*{flex-grow:1}th,td{font-size:14px;padding:10px} .metrics>div{padding:11px;flex-basis:100px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:letter;margin:.55in}
+@media print{
+ body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
+ .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
+ h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
+ body.sheet main{display:none}body.sheet #handouts{display:block}
+ .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
+ .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+}
+</style></head><body>
+<a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
+<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
+<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<div id="handouts"></div>
+<script>const labs={checkout:(()=>{const lab = {
+  title:'The E-Commerce Conversion Lab',
+  module:'03',
+  scenario:'Boxed Tamales · Edinburg',
+  hook:'I saved the bean box. Can you actually order it?',
+  intro:'Run a Friday pickup shop. Two classmates will try to order from your storefront. What they think happened to their money matters as much as the last click.',
+  minutes:25,
+  predict:'Sketch a product, a review screen and a confirmation. Circle the first point where a shopper might hesitate and write what you expect them to say.',
+  stages:['Set up','Shop 1','Revise','Shop 2','Compare','Funnel'],
+  debrief:'On paper, adapt your confirmation for a digital download on your blog. What would the reader have in hand, what still has to happen and how would you test that?',
+  init:()=>({
+    config:{listing:'draft', details:'none', cta:'Buy now', receipt:'short'},
+    runs:[], screen:'', item:'', edits:[], focus:'', submitted:false
+  }),
+  settings:{
+    listing:[['draft','Draft in editor only'],['hidden','Published outside Friday pickup'],['unavailable','Listed in Friday pickup, sold out'],['live','Listed in Friday pickup, available']],
+    details:[['none','Show total only'],['pay','Show total and payment timing'],['all','Show total, payment timing and pickup details']],
+    receipt:[['short','Success!'],['code','Reservation code and pickup details'],['all','Reservation, payment and pickup details']]
+  },
+  answers:{
+    paid:[['paid','Charged $4 online'],['due','Owe $4 at pickup'],['none','No order placed'],['unsure','I’m unsure']],
+    place:[['stall','Stall 6 in Edinburg, Friday noon to 1 p.m.'],['other','Another time or place'],['unsure','I can’t tell'],['none','No order placed']],
+    clue:[['find','Finding the bean box'],['stock','Availability'],['price','Price or quantity'],['action','The button label'],['pay','Payment timing'],['pickup','Pickup details'],['code','The final screen']]
+  },
+  focusOptions:[['find','Find the bean box'],['reserve','Reserve the right item'],['pay','Understand payment'],['pickup','Know the pickup plan']],
+  text(options,key){ return options.find(x=>x[0]===key)?.[1] || '' },
+  valid(options,key){return options.some(x=>x[0]===key)},
+  ask(name,label,options){return select(name,label,[['','Choose one…'],...options])},
+  pickup:'Stall 6 in Edinburg, Friday noon to 1 p.m.',
+  status(r){
+    if(r.submitted) return r.item==='Bean'?'Bean reserved':'Wrong box reserved ('+r.item+')'
+    return ({home:'Left home page',shelf:'Left product list',review:'Left review ('+r.item+')'})[r.exit]
+  },
+  gaps(r){
+    const g=[]
+    if(!r.submitted){
+      if(r.exit==='shelf' && ['draft','hidden'].includes(r.config.listing))g.push('The bean box was absent from the public list.')
+      if(r.exit==='shelf' && r.config.listing==='unavailable')g.push('The bean box was visible but unavailable.')
+      if(r.paid!=='none' || r.place!=='none')g.push('Stopping creates no reservation or payment obligation.')
+      return g.join(' ') || 'No order. Ask what would have kept the shopper moving.'
+    }
+    if(r.item!=='Bean')g.push('The shopper reserved a different flavor.')
+    if(r.paid!=='due')g.push('No charge yet. The shopper owes $4 at pickup.')
+    if(r.place!=='stall')g.push('The pickup plan needs a second look.')
+    return g.join(' ') || 'The shopper reserved the right box and recalled both terms.'
+  },
+  editor(s){
+    const c=s.config
+    return heading(s.step?'What did the shopper think happened?':'Three products in the editor. How many in the shop?',
+      s.step?'Take back the device. Write down one clue you observed. Revise at least one setting, then hand the store to a different shopper.':'Seller only. Use the current draft to test it as is, or change the settings. Do the sketch on paper first.')+
+      (s.step?this.observation(s.runs[0],'First visit')+this.ask('focus','What should improve on the next visit?',this.focusOptions):'')+
+      note('Each box holds three tamales for $4 total. Buyers reserve one box, show code T6 at '+this.pickup+' and pay there. No online payment.','info')+
+      grid(
+        panel('Catalog', '<p>Chicken and pork are in Friday pickup and available. One category appears on the home page.</p>'+
+          select('listing','Bean box status',this.settings.listing,c.listing)),
+        panel('Review and confirmation',select('details','Before the last click',this.settings.details,c.details)+
+          field('cta','Last button text, 1 to 36 characters',c.cta)+
+          select('receipt','After the last click',this.settings.receipt,c.receipt))
+      )+actions(btn('open','Save this version and hide editor'))
+  },
+  shop(s){
+    const n=s.runs.length+1, c=s.config
+    if(s.screen==='handoff')return heading('Pass the device to shopper '+n+'.','Seller, stay quiet. Observer, record the shopper’s words on paper. Choose a classmate who hasn’t seen this store.')+
+      panel('Shopper’s task','<p>Try to order one box of bean tamales for Friday. Think aloud. Stop at any point if you would leave the store. No real transactions occur.</p>')+actions(btn('visit','Enter Boxed Tamales'))
+    if(s.screen==='recall')return heading('Shopper '+n+', what happened?','Answer from memory. Tell your observer which detail helped or confused you before returning the device.')+
+      this.ask('paid','What happened to your money in the shop?',this.answers.paid)+
+      this.ask('place','When and where could you collect your order?',this.answers.place)+
+      this.ask('clue','Which detail affected your decision most?',this.answers.clue)+
+      actions(btn('save','Record answers and return to seller'))
+    const stop=btn('leave','I would leave the shop','quiet')
+    const head=heading('Boxed Tamales','Edinburg  /  Friday pickup')
+    if(s.screen==='home')return head+panel('Three tamales in every box','<p>Each box costs $4. Choose one flavor.</p>'+actions(btn('browse','Shop Friday pickup'),stop))
+    if(s.screen==='shelf'){
+      const box=x=>choice(x,x+' box','3 tamales · $4 · Review this box')
+      return head+'<h3>Choose one box</h3>'+grid(box('Chicken'),box('Pork'),
+        c.listing==='live'?box('Bean'):c.listing==='unavailable'?panel('Bean box','<p>3 tamales · $4 · Sold out</p>'):'')+
+        actions(stop)
+    }
+    if(s.screen==='review')return head+panel('Review order',metrics([['Box',s.item],['Tamales',3],['Total','$4']])+
+       (c.details!=='none'?'<p>Pay $4 at pickup.</p>':'')+
+       (c.details==='all'?'<p>'+this.pickup+'</p>':'')+
+       actions(btn('order',esc(c.cta)),btn('back','Change flavor','secondary'),stop))
+    if(s.screen==='receipt')return head+
+      (c.receipt==='short'?panel('Success!','<p>Thank you.</p>'):panel('Reserved · '+s.item+' box',
+       (c.receipt==='all'?'<p>No payment taken. Pay $4 at pickup.</p>':'')+'<p>Show code <strong>T6</strong> at '+this.pickup+'</p>'))+
+       actions(btn('done','Finish visit'))
+  },
+  observation(r,label){
+    return panel(label+' · '+this.status(r),'<p>Final button text in this build <strong>“'+esc(r.config.cta)+'”</strong></p>'+
+      '<p>'+this.text(this.answers.paid,r.paid)+'<br>'+this.text(this.answers.place,r.place)+'</p>'+
+      '<p>Key detail · '+this.text(this.answers.clue,r.clue)+'</p>'+note(this.gaps(r),'info'))
+  },
+  view(s){
+    if(s.step===0 || s.step===2)return this.editor(s)
+    if(s.step===1 || s.step===3)return this.shop(s)
+    if(s.step===4)return heading('Did the second shopper get further?','Your intended improvement was “'+this.text(this.focusOptions,s.focus)+'.” Point to one observation that supports or challenges it.')+
+      grid(...s.runs.map((r,i)=>this.observation(r,'Visit '+(i+1))))+
+      note('You changed '+s.edits.join(', ')+'. Two shoppers cannot establish a conversion lift. Write a rival explanation and one thing you would hold constant next time.','info')+
+      actions(btn('compare','Open a separate traffic sample'))
+    return heading('Five reservations. Which rate would you report?','These fictional visits come from a separate nested funnel. Keep your two classroom visits out of these counts.')+
+      metrics([['Product views',100],['Of those, carts',20],['Of those, reservations',5]])+
+      note('Write both fractions on paper. Enter percentages from 0 to 100. Keep your first answer visible on paper.','info')+
+      grid(field('cart','Cart to reservation (%)','','number'),field('full','Product to reservation (%)','','number'))+
+      this.ask('next','What would you investigate next?',this.checks)+actions(btn('finish','Compare my calculations'))
+  },
+  checks:[['listing','Watch a visitor try to find an item'],['review','Ask a shopper what the last button means'],['payment','Reconcile reservations against Stall 6 payments']],
+  act(s,id,v){
+    if((s.step===0 || s.step===2) && id==='open'){
+      const config={listing:v.listing,details:v.details,receipt:v.receipt,cta:(v.cta||'').trim()}
+      if(!config.cta || config.cta.length>36)return 'Give your button a label of 1 to 36 characters.'
+      if(Object.keys(this.settings).some(k=>!this.valid(this.settings[k],config[k])))return 'Check all three store settings.'
+      if(s.step===2){
+        if(!this.valid(this.focusOptions,v.focus))return 'Choose a goal for your revision.'
+        const names={listing:'bean listing',details:'review details',receipt:'confirmation',cta:'button text'}
+        const edits=Object.keys(config).filter(k=>config[k]!==s.config[k]).map(k=>names[k])
+        if(!edits.length)return 'Change one setting. If the first test went well, try another clear button label.'
+        s.edits=edits
+        s.focus=v.focus
+      }
+      Object.assign(s,{config,screen:'handoff',item:'',submitted:false,exit:'',step:s.step+1})
+      return
+    }
+    if(s.step===1 || s.step===3){
+      const p=s.screen
+      if(id==='visit' && p==='handoff')s.screen='home'
+      else if(id==='browse' && p==='home')s.screen='shelf'
+      else if(p==='shelf' && (['Pork','Chicken'].includes(id) || (id==='Bean' && s.config.listing==='live'))){
+        s.item=id
+        s.screen='review'
+      }else if(p==='review' && id==='back'){s.item='';s.screen='shelf'}
+      else if(p==='review' && id==='order'){s.screen='receipt';s.submitted=true;s.exit='receipt'}
+      else if(id==='leave' && ['home','shelf','review'].includes(p)){s.exit=p;s.screen='recall'}
+      else if(id==='done' && p==='receipt')s.screen='recall'
+      else if(id==='save' && p==='recall'){
+        if(Object.keys(this.answers).some(k=>!this.valid(this.answers[k],v[k])))return 'Choose one response for each question. Uncertainty is useful evidence.'
+        s.runs.push({config:{...s.config},item:s.item,submitted:s.submitted,exit:s.exit,paid:v.paid,place:v.place,clue:v.clue})
+        s.step++
+      }else return 'That option is unavailable in this view.'
+      return
+    }
+    if(s.step===4 && id==='compare'){s.step++;return}
+    if(s.step===5 && id==='finish'){
+      if([v.cart,v.full].some(x=>!String(x??'').trim() || !Number.isFinite(Number(x)) || +x<0 || +x>100))return 'Enter both percentages from 0 to 100.'
+      if(!this.valid(this.checks,v.next))return 'Pick a follow-up check.'
+      s.cart=+v.cart;s.full=+v.full;s.next=v.next;s.step++
+      return
+    }
+    return 'Choose a current action.'
+  },
+  report(s){
+    const rows=[]
+    s.runs.forEach((r,i)=>{
+      rows.push(['Build '+(i+1),[this.text(this.settings.listing,r.config.listing),this.text(this.settings.details,r.config.details),'“'+r.config.cta+'”',this.text(this.settings.receipt,r.config.receipt)].join(' · ')])
+      rows.push(['Shopper '+(i+1),[this.status(r),this.text(this.answers.paid,r.paid),this.text(this.answers.place,r.place),this.text(this.answers.clue,r.clue)].join(' / ')])
+      rows.push(['Evidence '+(i+1),this.gaps(r)])
+    })
+    rows.push(['Revision',this.text(this.focusOptions,s.focus)+' · Changed '+s.edits.join(', ')+'. Two visits cannot establish lift.'])
+    rows.push(['Separate sample','Your cart rate '+s.cart+'% vs 5/20 = 25%. Your full rate '+s.full+'% vs 5/100 = 5%. These count reservations. Payments are unknown.'])
+    rows.push(['Next check',this.text(this.checks,s.next)+'. '+({listing:'80 visits never reached the cart. Watch for a barrier.',review:'15 cart visits stopped. Test a specific explanation.',payment:'Look for completed payments before claiming revenue.'})[s.next]])
+    return rows
+  },
+  
+}
+
+return lab})()};
+const prompts={"checkout": ["Sketch the product, order review and confirmation. Show what the shopper owes and when.", "Record one hesitation or quote from the first shopper. What did you change? Have a second shopper try it.", "Compare both runs. Separately, calculate cart-to-order and visit-to-order rates. What can those rates leave unexplained?"]};
+
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const heading=(a,b='')=>'<h2>'+a+'</h2>'+(b?'<p class="lead">'+b+'</p>':'');
+const panel=(a,b)=>'<section class="panel"><h3>'+a+'</h3>'+b+'</section>';
+const note=(a,k='info')=>'<div class="note '+k+'">'+a+'</div>';
+const grid=(...a)=>'<div class="grid">'+a.join('')+'</div>';
+const metrics=a=>'<div class="metrics">'+a.map(([k,v])=>'<div><span>'+k+'</span><strong>'+v+'</strong></div>').join('')+'</div>';
+const table=(h,r)=>'<div tabindex="0" role="region" aria-label="Data table" class="scroll"><table><thead><tr>'+h.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+r.map(a=>'<tr>'+a.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const btn=(id,t,k='primary')=>'<button type="button" class="'+k+'" data-id="'+esc(id)+'">'+t+'</button>';
+const choice=(id,h,d,on)=>'<button type="button" '+(typeof on==='boolean'?'aria-pressed="'+on+'" ':'')+'class="choice '+(on?'chosen':'')+'" data-id="'+esc(id)+'"><span><b>'+h+'</b><span>'+d+'</span></span><i aria-hidden="true">'+(on?'✓':'→')+'</i></button>';
+const actions=(...b)=>'<div class="actions">'+b.join('')+'</div>';
+const field=(n,l,x='',t='text',pl='')=>'<label>'+l+'<input name="'+esc(n)+'" type="'+esc(t)+'" '+(t==='number'?'step="any"':'maxlength="400"')+' value="'+esc(x)+'" placeholder="'+esc(pl)+'"></label>';
+const select=(n,l,opts,x='')=>'<label>'+l+'<select name="'+esc(n)+'">'+opts.map(([v,l])=>'<option value="'+esc(v)+'"'+(String(v)===String(x)?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>';
+const area=(n,l,x='',p='')=>'<label>'+l+'<textarea name="'+esc(n)+'" maxlength="750" rows="3" placeholder="'+esc(p)+'">'+esc(x)+'</textarea></label>';
+const $=id=>document.getElementById(id);
+const icons={
+budget:'M3 19V9h4v10zM10 19V4h4v15zM17 19v-7h4v7z',
+checkout:'M3 7h18l-1 14H4L3 7ZM8 10V6a4 4 0 0 1 8 0v4M9 15l2 2 4-4',
+avatar:'M4 18v3l5-3h9a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v9q0 2 1 3M9 14c0-3.2 6-3.2 6 0M14 8a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+detective:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2 5.5 5 5M7 12l3-3 2 2 3-3',
+search:'M3 4h14v5M3 4v16h7M3 8h9M7 12h2M7 16h1M19 15a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm-1 3 3 3',
+ab:'M3 6h4c6 0 4 12 10 12h4M18 15l3 3-3 3M3 18h4c6 0 4-12 10-12h4M18 3l3 3-3 3',
+inbox:'M2 13 6 4h12l4 9v7H2v-7h6l2 3h4l2-3h6M9 9h6',
+crisis:'M3 9v6h5l12 5V4L8 9H3ZM8 9v6m-3 0 2 6h4l-2-5M12 5l-1-2M15 4l1-2'
+};
+const icon=k=>'<svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
+let key,lab,s,draft={},memory={},persist=true;
+
+const storage=k=>'marketing4360.v1.'+k;
+function read(k){
+ let raw=memory[k];try{if(persist)raw=localStorage.getItem(storage(k))||raw}catch{persist=false}
+ try{const a=JSON.parse(raw); if(a && Number.isInteger(a.step)&&a.step>=-1&&a.step<=labs[k].stages.length)return a;}catch{}return null;
+}
+function save(){
+ memory[key]=JSON.stringify({...s,_draft:draft});
+ try{localStorage.setItem(storage(key),memory[key])}catch{persist=false}
+}
+const idTitle=t=>esc(t.replace(/^The /,''));
+function route(){
+ key=Object.keys(labs)[0];
+ lab=labs[key];s=read(key)||{...lab.init(),step:-1};
+ draft=s._draft||{};delete s._draft;draw()
+}
+function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
+function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function draw(){
+ const end=s.step===lab.stages.length,start=s.step<0;
+ document.title=lab.title+' • MARK 4360';
+ $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
+ const steps=['Brief',...lab.stages,'Record'];
+ let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
+ let inner;
+ if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
+ '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
+ else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
+ '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+ else inner=lab.view(s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const form=$('form');form.onsubmit=e=>e.preventDefault();
+ for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
+ form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
+}
+function sheetMarkup(k,L){
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(!b||!key)return;
+ const id=b.dataset.id;
+ if(id==='_sheet'){$('handouts').innerHTML=sheetMarkup(key,lab);document.body.classList.add('sheet');window.print();return}
+ if(id==='_print'){document.body.classList.remove('sheet');window.print();return}
+ if(id==='_reset'){if(!confirm('Clear this case on this device? Save a PDF first if you want to keep this run.'))return;
+ s={...lab.init(),step:-1};draft={};delete memory[key];try{localStorage.removeItem(storage(key))}catch{}draw();return}
+ const oldStep=s.step,y=window.scrollY;
+ if(id==='_start')s.step=0;else{
+ const copy=JSON.parse(JSON.stringify(s)),v=Object.fromEntries(new FormData($('form')));
+ const err=lab.act(copy,id,v);
+ if(typeof err==='string'&&err){
+ $('err')?.remove();let el=document.createElement('div');el.id='err';el.setAttribute('role','alert');el.className='note warn';el.tabIndex=-1;el.textContent=err;
+ (b.closest('.actions,.grid')||b).before(el);el.focus();return}
+ s=copy;
+ }
+ draft={};save();draw();
+ if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+});
+window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));
+
+route();
+</script></body></html>

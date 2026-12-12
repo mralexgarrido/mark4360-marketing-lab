@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19282e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%276%27 fill=%27%2319292e%27/%3E%3Cpath fill=%27%23ff753b%27 d=%27M4 29V17l7-5v17zM14 29V6l7 5v18zM24 29V14l7-8v23z%27/%3E%3C/svg%3E"><title>The Community Manager Simulator | MARK 4360</title><meta name="description" content="A couple left that question under a sunset portrait. You run the inbox for a fictional McAllen photographer with room for 12 personal responses this week and 25 new threads.">
+<style>:root{--ink:#19292e;--brand:#ae3906;--slate:#526169;--line:#d5dddc;--paper:#fff;--orange:#ff7438;--fog:#f5f6f3;--tint:#fff1e6;--green:#0e6356}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fog);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+button,select,input,textarea{font:inherit;color:inherit;max-width:100%}
+a{color:inherit;text-underline-offset:4px}button,a{touch-action:manipulation}
+a:focus-visible,button:focus-visible,input:focus,textarea:focus,select:focus,.scroll:focus-visible{outline:3px solid #0075b4;outline-offset:3px}
+.skip{position:absolute;left:0;top:-90px;background:#fff;padding:12px}.skip:focus{top:0}
+.wrap{width:min(1200px,91%);margin:auto}
+header{background:var(--ink);color:white}
+header .wrap,.brand,nav,footer,.shelf,.meta,.foot,.activity,.handhead{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header .wrap{min-height:68px}
+.brand{gap:12px}.brand b{letter-spacing:.04em;font-size:17px}.brand span{border-left:1px solid #526167;padding-left:14px;font-size:14px;color:#cdd9da;letter-spacing:.09em}
+nav a,.topbtn{font-size:14px;font-weight:600}
+main{min-height:78vh;outline:none;padding-bottom:38px}
+.hero{display:flex;gap:44px;align-items:center;justify-content:space-between;padding:46px 0 36px}
+.hero h1{font-size:clamp(45px,6vw,79px);margin:8px 0 14px;letter-spacing:-.064em;line-height:1.05}
+.hero h1 span{color:var(--brand)}.hero p{font-size:18px;color:var(--slate);margin:0;max-width:660px}
+.eyebrow,.meta>span,.activity,.handhead,.wtail,.hero aside span{font:bold 12px/1.4 ui-monospace,Consolas,monospace;text-transform:uppercase;color:var(--brand);letter-spacing:.075em}
+.hero aside{border-left:3px solid var(--orange);padding:4px 0 4px 22px;color:var(--slate);font-size:15px;min-width:250px}
+.hero aside b{display:block;color:var(--ink);font-size:19px;margin:.4em 0 2px}
+.shelf{border-top:1px solid #c7cfcd;padding:18px 0}.shelf>span{font-size:14px;color:var(--slate)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile,.work{border-radius:16px;border:1px solid var(--line);background:white}
+.tile{display:flex;flex-direction:column;text-decoration:none;padding:22px;min-height:276px;transition:box-shadow .16s,border-color .16s}
+.tile:hover{box-shadow:0 6px 22px #1b302813;border-color:var(--brand)}
+.stamp{display:grid;place-items:center;background:#ffebe0;color:var(--brand);width:46px;height:46px;border-radius:14px;flex-shrink:0}
+.meta>span{color:var(--slate);font-size:11px;text-align:right}.tile h2{font-size:23px;letter-spacing:-.038em;margin:20px 0 8px;line-height:1.14}
+.tile p{margin:0 0 20px;color:var(--slate);font-size:15px;line-height:1.4}
+.foot{margin-top:auto;color:var(--brand);font-size:13px;font-weight:700;border-top:1px solid #edf0ef;padding-top:11px}
+.foot strong{font-size:21px;line-height:1}
+footer.wrap{font-size:13px;color:var(--slate);border-top:1px solid var(--line);padding:20px 0 32px}
+.workspace{display:grid;grid-template-columns:minmax(215px,26%) minmax(0,1fr);align-items:start;gap:4%;max-width:1120px;margin:38px auto 14px}
+.rail{padding-top:8px}.rail .stamp{margin-bottom:18px;background:#ffe4d2}
+.rail h1{font-size:clamp(24px,2.6vw,36px);line-height:1.12;letter-spacing:-.04em;margin:8px 0}
+.rail p,.autosave{color:var(--slate);font-size:14px}
+.rail ol{list-style:none;padding:18px 0 0;border-top:1px solid var(--line);margin:23px 0 0}
+.rail li{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--slate);padding:7px 0}
+.rail li span{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;border:1px solid #bdc6c6;font:600 12px ui-monospace,monospace}
+li[aria-current=step]{color:var(--brand);font-weight:750}li[aria-current=step] span{background:var(--brand);color:white;border-color:var(--brand)}.rail .done span{color:var(--green);border-color:#afcdc5;background:#e3f2ed}
+.work{min-width:0;padding:clamp(20px,3vw,40px);box-shadow:0 3px 9px #15272704}
+.activity{padding-bottom:15px;margin-bottom:22px;border-bottom:1px solid var(--line);gap:8px}.activity span:last-child{color:var(--slate);text-align:right}
+h2{margin:0 0 .5em;font-size:clamp(27px,2.8vw,37px);line-height:1.13;letter-spacing:-.04em}h3{font-size:19px;line-height:1.29;margin:.5em 0;letter-spacing:-.02em}
+p{margin:.65em 0 1em}.lead{font-size:18px;line-height:1.5;color:#3a4e54}
+small{font-size:14px}.autosave{font-size:12px;margin:18px 0 0}
+.paper{border-radius:12px;background:#fff5ec;padding:24px;margin:24px 0}
+.paper h3{font-size:22px;margin:.45em 0}.paper p,.panel p:last-child{margin-bottom:0}
+.panel{padding:18px;border-radius:12px;border:1px solid var(--line);margin:14px 0;min-width:0}
+.panel h3:first-child{margin-top:0}
+.note{background:#edf2f4;border-left:4px solid #607c88;padding:14px 17px;margin:16px 0;border-radius:0 8px 8px 0}
+.good{background:#eaf6ee;border-color:var(--green)}.warn{background:#fff0e4;border-color:#cd4e19}
+blockquote{font-size:20px;line-height:1.4;margin:14px 0;padding-left:16px;border-left:3px solid var(--orange);font-family:Georgia,serif}
+button{display:inline-flex;justify-content:center;align-items:center;text-align:center;border:1px solid transparent;border-radius:9px;min-height:46px;padding:11px 17px;font-size:15px;line-height:1.35;font-weight:680;cursor:pointer;background:none}
+.primary{background:var(--brand);color:white}.primary:hover{background:#872c05}.secondary{border-color:#adbab9;background:white}.quiet{color:var(--brand);text-decoration:underline}
+.topbtn{color:white;border-color:#6d7d82;padding:7px 14px;min-height:40px}.topbtn:hover{background:#37494e}
+.secondary:hover,.quiet:hover,.choice:hover{background:var(--tint);border-color:#be6d45}
+.actions,.metrics{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 2px}
+.choice{display:flex;align-items:center;justify-content:space-between;gap:9px;width:100%;background:white;border:1px solid #b8c3c3;padding:16px;border-radius:12px;margin:10px 0;text-align:left;font-size:16px}
+.choice b{font-weight:700}.choice span span{display:block;font-size:15px;font-weight:425;line-height:1.44;color:#45555b;margin-top:4px}
+.choice i{font-style:normal;color:var(--brand);font-size:20px}.choice.chosen{background:var(--tint);border:2px solid var(--brand);padding:15px}
+label{display:block;margin:16px 0;font-weight:650;font-size:15px}
+input,textarea,select{font-weight:425;width:100%;display:block;margin-top:6px;border:1px solid #859697;border-radius:8px;background:white;font-size:16px;padding:11px;min-height:48px}
+textarea{resize:vertical}select,option{white-space:normal;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+.grid>*{margin:0;min-width:0}.grid>.choice{height:100%}
+.metrics{margin:14px 0}.metrics>div{display:flex;flex:1 1 120px;flex-direction:column;padding:14px;background:#f1f5f3;border-radius:10px;min-width:0}
+.metrics span{font-size:13px;color:#425857;font-weight:600}.metrics strong{font-size:21px;letter-spacing:-.03em}
+.scroll{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{width:100%;border-spacing:0;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:11px;text-align:left;vertical-align:top;min-width:72px;line-height:1.35}th{background:#eef3f1;font-size:14px}td{border-top:1px solid #e0e6e3}
+.record>div{display:grid;grid-template-columns:26% 1fr;border-top:1px solid var(--line);gap:12px;padding:10px 0;font-size:15px}.record span{white-space:pre-wrap}
+#handouts{display:none}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{padding:18px}.workspace{gap:3%}}
+@media(max-width:850px){.hero aside{display:none}.workspace{display:block;margin-top:22px}.rail{margin:0 0 17px;padding:0}.rail .stamp{display:none}.rail ol{display:none}.rail p{margin:0}.rail h1{margin:4px 0}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:610px){.brand span{display:none}.brand{gap:6px}.brand b{font-size:14px}.brand svg{width:26px}nav{gap:13px}.topbtn{font-size:13px;padding:4px 11px}.hero{padding:28px 0}.hero p,.lead{font-size:16px}.work{padding:18px}.paper{padding:18px}.paper h3{font-size:19px}.shelf{font-size:15px}.shelf>span{font-size:12px}.tile{min-height:0}.tile h2{margin-top:14px}.grid,.cards{grid-template-columns:minmax(0,1fr)}footer.wrap,.record>div{display:block}.record b,footer.wrap span{display:block}.record b{margin-bottom:4px}.activity{font-size:10px;margin-bottom:15px}.actions>*{flex-grow:1}th,td{font-size:14px;padding:10px} .metrics>div{padding:11px;flex-basis:100px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:letter;margin:.55in}
+@media print{
+ body{background:#fff;color:#172326;font:11pt/1.3 Arial,sans-serif}
+ .wrap{width:100%}header,nav,footer.wrap,.rail ol,.stamp,.actions,.autosave,.skip,button,.lead{display:none}
+ main{min-height:0;padding:0}.workspace{display:block;margin:0}.work,.rail{padding:0;margin:0;border:none;box-shadow:none}.rail:before{content:'UTRGV   /   MARK 4360   /   2027     •     ';font:bold 10pt Arial;color:var(--brand)}
+ .rail h1{font-size:20pt;margin:.2em 0}.rail p{margin:.3em 0}.activity{margin:.6em 0;padding:0 0 .5em}
+ h2{font-size:17pt}.record>div{font-size:10.5pt;padding:6pt 0;break-inside:avoid;grid-template-columns:23% 1fr;gap:9pt}.note{font-size:10.5pt;padding:7pt 10pt;break-inside:avoid}
+ body.sheet main{display:none}body.sheet #handouts{display:block}
+ .handout{break-after:page}.handout:last-child{break-after:auto}.handhead{border-bottom:1.5pt solid var(--brand);padding:0 0 6pt;margin:0 0 10pt}
+ .handout h2{font-size:21pt;margin:6pt 0 9pt}.wname{font-size:10pt}.handout p{font-size:10.5pt;margin:10pt 0}
+ .wq{margin:11pt 0 0;font-size:11pt;line-height:1.25;break-inside:avoid}.lines div{border-bottom:.5pt solid #859499;height:21pt}.wtail{margin-top:15pt;font-size:8pt;color:#475b62}
+}
+</style></head><body>
+<a class="skip" href="#app" onclick="event.preventDefault();document.getElementById('app').focus()">Skip to case</a>
+<header><div class="wrap"><div class="brand"><svg width="34" height="32" viewBox="0 0 36 32" aria-hidden="true" fill="#ff753b"><path d="M0 27V15l8-5v17zM12 27V5l8 5v17zM24 27V13L32 4v23z"/></svg><b>MARK 4360</b><span>UTRGV</span></div><nav id="tools"></nav></div></header>
+<main class="wrap" tabindex="-1" id="app"><noscript>This simulation needs JavaScript. Enable it to open the case and print your worksheet.</noscript></main>
+<footer class="wrap"><strong>UTRGV &nbsp; / &nbsp; MARK 4360</strong><span>Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing &nbsp; · &nbsp; 2027</span></footer>
+<div id="handouts"></div>
+<script>const labs={inbox:(()=>{const lab = {
+ title:'The Community Manager Simulator', module:'02', scenario:'Luz del Valle Weddings · McAllen',
+ hook:'Is October open?',
+ intro:'A couple left that question under a sunset portrait. You run the inbox for a fictional McAllen photographer with room for 12 personal responses this week and 25 new threads.',
+ minutes:23, predict:'Write what a missing public reply tells you, what it leaves unknown and one question you would ask the owner.',
+ stages:['The post','Public reply','Monday','Thursday','Handoff'],
+ init:()=>({claim:'',pin:'',draft:{},sent:{},focus:'',review:false,pick:''}),
+ debrief:'A reader asks for a recommendation under your blog post. What could you answer publicly, what needs a private conversation, and what would you count next week?',
+ open:[['Oct 2','Oct 16','Oct 23','Nov 6','Nov 13'],['Oct 2','Oct 23','Oct 30','Nov 6','Nov 13']],
+ claims:{seen:'No reply is visible.',ignore:'The studio ignored them.',sent:'A private message surely went out.'},
+ pins:{
+  form:['Link the private date form','The next couple can check a date without sharing details publicly.'],
+  dm:['Keep it private','The first couple has help. Future visitors still have to figure out how to check a date.'],
+  yes:['Pin “All October dates available!”','The calendar contradicts this claim. Give the owner a correction for the post.'],
+  ask:['Ask for contact details in public','The couple declines to post personal information. Replace this request with a private route.']
+ },
+ moves:{
+  fit:['Invite privately','Share the current opening and next step without promising a hold.'],
+  alt:['Offer alternatives','Explain privately that the requested date is full and offer another date.'],
+  clarify:['Ask for the date','Request the missing Saturday privately.'],
+  support:['Route to client services','Send a private acknowledgment and assign the issue to the client lead.'],
+  route:['Reply in public','Point to the private form for dates or the vendor page for partnerships.'],
+  promise:['Promise a booking','Tell this person the date is theirs.'],
+  flag:['Filter as spam','Remove from the active queue. No personal reply.'],
+  wait:['Leave queued','Keep the message for later.']
+ },
+ // [id, message, date or category, optional date supplied by a follow-up]
+ rows:[
+  ['A1','Could we talk about Oct 16 before I tour the venue?','Oct 16'],
+  ['X1','Client DM · Our gallery link expired. Can someone help before tonight?','support'],
+  ['A2','Any room for our Oct 9 ceremony?','Oct 9'],
+  ['B1','¿Está libre el 23 de octubre? Is Oct 23 open?','Oct 23'],
+  ['X2','Comment · Where do I send our date?','route'],
+  ['A3','We picked a November Saturday. Could you send pricing?','clarify','Nov 13'],
+  ['A4','Oct 30 is the only date the chapel has. Is it open?','Oct 30'],
+  ['B2','We need a photographer for Nov 6. Do you travel to Mission?','Nov 6'],
+  ['X3','Spam · Guaranteed 5,000 followers. Pay today!','flag'],
+  ['A5','Our families can make Nov 20. Could we meet?','Nov 20'],
+  ['B3','We have a Saturday date. Can we see your packages?','clarify','Oct 9'],
+  ['A6','Oct 2 reception in McAllen. Can we schedule a call?','Oct 2'],
+  ['B4','We heard Oct 16 was free. Can we visit today?','Oct 16'],
+  ['A7','We can do Oct 30. Is anyone still available?','Oct 30'],
+  ['X4','Client DM · Please take our portrait off the portfolio today.','support'],
+  ['B5','Is Nov 13 available for a small wedding?','Nov 13'],
+  ['A8','We moved the wedding to Nov 27. Will that work?','Nov 27'],
+  ['X5','Comment · I am a florist. Where do you take partnership requests?','route'],
+  ['B6','We chose a fall Saturday. May I request a quote?','clarify','Oct 30'],
+  ['A9','Is Oct 9 open for a courthouse wedding?','Oct 9'],
+  ['X6','Spam · Buy a verified badge from us in five minutes!','flag'],
+  ['B7','Our venue confirmed Oct 2. Are you available?','Oct 2'],
+  ['A10','Is there time to discuss Nov 6?','Nov 6'],
+  ['X7','Client DM · Our invoice lists the wrong package. Who can check?','support'],
+  ['B8','Will you be free Oct 23 for a garden reception?','Oct 23']
+ ],
+ queue(s){return this.rows.slice(0,s.step===2?12:25).filter(([id])=>!s.sent[id]);},
+ cost(m){return Object.values(m).filter(a=>!['wait','flag'].includes(a)).length;},
+ approved(row,wave){
+  const key=row[2];
+  return ['support','route','flag','clarify'].includes(key)?key:(this.open[wave].includes(key)?'fit':'alt');
+ },
+ outcome(row,r){
+  const correct=this.approved(row,r.wave);
+  if(r.action!==correct){
+   if(r.action==='flag')return 'Wrongly filtered. Recover the thread.';
+   if(r.action==='promise')return 'Unauthorized promise. Ask the owner to correct it.';
+   return 'Mismatch. '+this.moves[correct][1];
+  }
+  if(correct==='clarify')return 'They replied with '+row[3]+'. '+(r.hit?'Open when checked. Owner to follow up.':'Full. Owner to offer alternatives.');
+  return {fit:'Open when checked. Inquiry routed.',alt:'Full. Another Saturday offered.',support:'Client lead assigned. Resolution pending.',flag:'Spam filtered.',route:'A public next step is visible.'}[correct];
+ },
+ tally(s){
+  const results=Object.values(s.sent);
+  const hits=Object.keys(s.sent).filter(id=>s.sent[id].hit);
+  return {cost:this.cost(s.draft)+this.cost(Object.fromEntries(Object.entries(s.sent).map(([k,r])=>[k,r.action]))),
+   hits,errors:results.filter(r=>!r.ok).length,waiting:25-results.length,
+   clients:['X1','X4','X7'].filter(id=>s.sent[id]?.ok),
+   a:hits.filter(id=>id[0]==='A').length,b:hits.filter(id=>id[0]==='B').length};
+ },
+ log(s,wave){
+  const rows=this.rows.filter(([id])=>s.sent[id]?.wave===wave).map(row=>{
+   const r=s.sent[row[0]];
+   return [row[0],this.moves[r.action][0],this.outcome(row,r)];
+  });
+  return rows.length?table(['ID','Decision','Result'],rows):note('No messages processed this shift.','warn');
+ },
+ view(s){
+  const t=this.tally(s);
+  if(s.step===0)return heading('What did you actually see?','Last Friday’s Instagram posts are still public. The private log is closed for now.')+
+   grid(panel('Our gallery','<p>Sunset wedding portrait</p><blockquote>“Is October open?”</blockquote><small>No replies visible</small>'),
+   panel('Another McAllen studio','<p>Full venue gallery</p><blockquote>“Check your date.”</blockquote><small>Inquiry form linked</small>'))+
+   note('Write two observations on paper. Select the statement you would put in a client report.','info')+
+   actions(...Object.entries(this.claims).map(([k,x])=>btn(k,x,'secondary')));
+  if(s.step===1)return heading('The private log opens','Last Friday, 4:12 p.m. The studio sent the couple a date form privately. That archived exchange is outside this week’s queue.')+
+   note(s.claim==='seen'?'You reported what was visible.':'You inferred more than the public post showed. Even a correct guess needs evidence.',s.claim==='seen'?'good':'warn')+
+   panel('The owner’s brief','<p>Find inquiries for open fall Saturdays. Only the owner can confirm bookings. Our profile has a private form and a vendor page.</p>')+
+   '<p>Write a public response of 25 words or fewer by hand. What will future visitors see? This one-time profile edit is free.</p>'+
+   grid(...Object.entries(this.pins).map(([k,a])=>choice(k,a[0],{form:'Share the path for everyone.',dm:'Leave the post unchanged.',yes:'Try to drive more inquiries.',ask:'Request a phone number in the thread.'}[k])));
+  if(s.step===4)return heading('Which gallery deserves another week?','You can fund one more post or request a fairer test. Check the handoff before deciding.')+
+   metrics([['Personal replies',t.cost+' / 12'],['Open when checked',t.hits.length],['Client handoffs',t.clients.length+' / 3'],['Still queued',t.waiting]])+
+   panel('Thursday outcomes',this.log(s,1))+
+   panel('Monday outcomes',this.log(s,0))+
+   note('Threads needing review for an incorrect action: '+t.errors+'. Waiting IDs: '+(this.rows.filter(([id])=>!s.sent[id]).map(r=>r[0]).join(', ')||'none')+'. Name an owner and next check on paper.','info')+
+   table(['Gallery','Visits','Inquiries','Matched in your run'],[['A',200,10,t.a],['B',80,8,t.b]])+
+   '<p>A match is an inquiry you verified against an opening at the time of your response. Several couples can ask about one date. No bookings were made here. You chose whom to check.</p>'+
+   note('Calculate both inquiry rates by hand. Defend your next post and name one limitation.','info')+
+   actions(btn('A','Try gallery A'),btn('B','Try gallery B'),btn('both','Request a fairer test','secondary'));
+  const w=s.step-2, list=this.queue(s), left=12-t.cost;
+  const status=metrics([['Personal slots left',left],['Threads this shift',list.length],['Matches so far',t.hits.length]])+
+   note('<strong>Open Saturdays · Fall 2027</strong> &nbsp; '+this.open[w].join(' · ')+'. Other fall Saturdays are full. Only the owner confirms.','info');
+  if(s.focus){
+   const row=list.find(([id])=>s.focus===id);
+   return heading(row[0]+' · '+(row[0][0]==='X'?'Community':'Private inquiry from gallery '+row[0][0]),'Write the actual words for your first private reply on paper. Use a response plan here.')+
+    panel('Incoming message','<blockquote>'+row[1]+'</blockquote>')+status+
+    '<p>Choose a plan to save it and return. Each reply or handoff costs one slot. Filtering and waiting are free.</p>'+
+    grid(...Object.entries(this.moves).map(([k,a])=>choice(k,a[0],a[1],(s.draft[s.focus]||'wait')===k)))+
+    actions(btn('back','Back without changes','secondary'));
+  }
+  const queued=list.filter(([id])=>!s.draft[id]||s.draft[id]==='wait').length;
+  const title=w?'Thursday · New requests':'Monday · First shift';
+  return heading(s.review?'Check the handoff':title,w?'A different couple booked Oct 16. Oct 30 reopened. Recheck all waiting requests. The owner handles changes to earlier referrals.':'Twelve personal responses cover both shifts. Thirteen more threads arrive Thursday.')+
+   (!s.review&&!w?note(this.pins[s.pin][1],'info'):'')+status+
+   (w&&!s.review?'<details><summary>Read Monday’s outcomes</summary>'+this.log(s,0)+'</details>':'')+
+   '<p>A and B are private gallery inquiries. X covers everything else. Replies and handoffs cost one slot. Spam filtering is free. Leave any thread queued to delay it.</p>'+
+   (s.review?note(queued+' waiting. '+(w?'These will need an owner next week.':'You can revisit them Thursday.')+' '+left+' slots remain. Sent actions cannot be undone.','warn'):'')+
+   actions(s.review?btn('commit',w?'Close the week':'Send and open Thursday'):btn('review','Review shift'),s.review?btn('back','Edit choices','secondary'):'')+
+   table(['Thread','Message','Plan'],list.map(([id,msg])=>[s.review?id:btn('read'+id,id,'secondary'),msg,this.moves[s.draft[id]||'wait'][0]]))+
+   actions(s.review?btn('revise','Edit this shift','secondary'):btn('check','Check all plans'));
+ },
+ act(s,id,v){
+  if(s.step===0&&Object.hasOwn(this.claims,id)){s.claim=id;s.step++;return;}
+  if(s.step===1&&Object.hasOwn(this.pins,id)){s.pin=id;s.step++;return;}
+  if(s.step===4&&['A','B','both'].includes(id)){s.pick=id;s.step++;return;}
+  if(s.step!==2&&s.step!==3)return 'Choose an available action.';
+  const list=this.queue(s);
+  if(id==='back'||id==='revise'){s.focus='';s.review=false;return;}
+  if(!s.focus&&!s.review&&id.startsWith('read')&&list.some(row=>row[0]===id.slice(4))){s.focus=id.slice(4);return;}
+  if(s.focus&&Object.hasOwn(this.moves,id)){
+   const draft={...s.draft,[s.focus]:id};
+   if(this.tally({...s,draft}).cost>12)return 'All 12 replies are allocated. Return to the queue and change an unsent plan to waiting to free a slot.';
+   s.draft=draft;s.focus='';return;
+  }
+  if(!s.focus&&!s.review&&['review','check'].includes(id)){s.review=true;return;}
+  if(s.review&&id==='commit'){
+   const wave=s.step-2;
+   for(const row of list){
+    const key=row[0],action=s.draft[key]||'wait';
+    if(action==='wait')continue;
+    const ok=action===this.approved(row,wave);
+    const hit=ok&&(action==='fit'||(action==='clarify'&&this.open[wave].includes(row[3])));
+    s.sent[key]={action,ok,hit,wave};
+   }
+   s.step++;s.review=false;s.draft={};return;
+  }
+  return 'Open a thread or review your shift first.';
+ },
+ report(s){
+  const t=this.tally(s);
+  const label=id=>this.rows.filter(([k])=>s.sent[k]?.wave===id).map(([k])=>k+' '+this.moves[s.sent[k].action][0]).join(', ')||'None';
+  return [
+   ['Evidence',this.claims[s.claim]+' The archive showed a private reply.'],
+   ['Profile',this.pins[s.pin].join('. ')],
+   ['Monday',label(0)],['Thursday',label(1)],
+   ['Capacity',t.cost+' of 12 replies. '+t.waiting+' waiting. '+t.errors+' mismatched actions.'],
+   ['Service',t.clients.length+' of 3 clients routed. Check '+(['X1','X4','X7'].filter(id=>!t.clients.includes(id)).join(', ')||'back with the client lead')+'.'],
+   ['Gallery A','10 ÷ 200 = 5% inquiry rate. '+t.a+' matched.'],
+   ['Gallery B','8 ÷ 80 = 10% inquiry rate. '+t.b+' matched.'],
+   ['Matches',(t.hits.join(', ')||'None')+'. Checked at reply time. Zero confirmed bookings by this team.'],
+   ['Next post',(s.pick==='both'?'Request a fairer test.':'Try gallery '+s.pick+'.')+' Reply priorities and changes in availability influence the observed matches.']
+  ];
+ },
+ 
+};
+
+return lab})()};
+const prompts={"inbox": ["What can a visitor see under the post? Name one thing a private message could change. Draft the public reply.", "Which three threads would you handle first? Use the current calendar. Record whom you leave waiting and why.", "Compare the gallery inquiry rates with your open-date matches. Which number would you take to the owner?"]};
+
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const heading=(a,b='')=>'<h2>'+a+'</h2>'+(b?'<p class="lead">'+b+'</p>':'');
+const panel=(a,b)=>'<section class="panel"><h3>'+a+'</h3>'+b+'</section>';
+const note=(a,k='info')=>'<div class="note '+k+'">'+a+'</div>';
+const grid=(...a)=>'<div class="grid">'+a.join('')+'</div>';
+const metrics=a=>'<div class="metrics">'+a.map(([k,v])=>'<div><span>'+k+'</span><strong>'+v+'</strong></div>').join('')+'</div>';
+const table=(h,r)=>'<div tabindex="0" role="region" aria-label="Data table" class="scroll"><table><thead><tr>'+h.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+r.map(a=>'<tr>'+a.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const btn=(id,t,k='primary')=>'<button type="button" class="'+k+'" data-id="'+esc(id)+'">'+t+'</button>';
+const choice=(id,h,d,on)=>'<button type="button" '+(typeof on==='boolean'?'aria-pressed="'+on+'" ':'')+'class="choice '+(on?'chosen':'')+'" data-id="'+esc(id)+'"><span><b>'+h+'</b><span>'+d+'</span></span><i aria-hidden="true">'+(on?'✓':'→')+'</i></button>';
+const actions=(...b)=>'<div class="actions">'+b.join('')+'</div>';
+const field=(n,l,x='',t='text',pl='')=>'<label>'+l+'<input name="'+esc(n)+'" type="'+esc(t)+'" '+(t==='number'?'step="any"':'maxlength="400"')+' value="'+esc(x)+'" placeholder="'+esc(pl)+'"></label>';
+const select=(n,l,opts,x='')=>'<label>'+l+'<select name="'+esc(n)+'">'+opts.map(([v,l])=>'<option value="'+esc(v)+'"'+(String(v)===String(x)?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label>';
+const area=(n,l,x='',p='')=>'<label>'+l+'<textarea name="'+esc(n)+'" maxlength="750" rows="3" placeholder="'+esc(p)+'">'+esc(x)+'</textarea></label>';
+const $=id=>document.getElementById(id);
+const icons={
+budget:'M3 19V9h4v10zM10 19V4h4v15zM17 19v-7h4v7z',
+checkout:'M3 7h18l-1 14H4L3 7ZM8 10V6a4 4 0 0 1 8 0v4M9 15l2 2 4-4',
+avatar:'M4 18v3l5-3h9a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v9q0 2 1 3M9 14c0-3.2 6-3.2 6 0M14 8a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+detective:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Zm-2 5.5 5 5M7 12l3-3 2 2 3-3',
+search:'M3 4h14v5M3 4v16h7M3 8h9M7 12h2M7 16h1M19 15a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0Zm-1 3 3 3',
+ab:'M3 6h4c6 0 4 12 10 12h4M18 15l3 3-3 3M3 18h4c6 0 4-12 10-12h4M18 3l3 3-3 3',
+inbox:'M2 13 6 4h12l4 9v7H2v-7h6l2 3h4l2-3h6M9 9h6',
+crisis:'M3 9v6h5l12 5V4L8 9H3ZM8 9v6m-3 0 2 6h4l-2-5M12 5l-1-2M15 4l1-2'
+};
+const icon=k=>'<svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>';
+let key,lab,s,draft={},memory={},persist=true;
+
+const storage=k=>'marketing4360.v1.'+k;
+function read(k){
+ let raw=memory[k];try{if(persist)raw=localStorage.getItem(storage(k))||raw}catch{persist=false}
+ try{const a=JSON.parse(raw); if(a && Number.isInteger(a.step)&&a.step>=-1&&a.step<=labs[k].stages.length)return a;}catch{}return null;
+}
+function save(){
+ memory[key]=JSON.stringify({...s,_draft:draft});
+ try{localStorage.setItem(storage(key),memory[key])}catch{persist=false}
+}
+const idTitle=t=>esc(t.replace(/^The /,''));
+function route(){
+ key=Object.keys(labs)[0];
+ lab=labs[key];s=read(key)||{...lab.init(),step:-1};
+ draft=s._draft||{};delete s._draft;draw()
+}
+function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
+function lines(n){return '<div class="lines">'+'<div></div>'.repeat(n)+'</div>'}
+function draw(){
+ const end=s.step===lab.stages.length,start=s.step<0;
+ document.title=lab.title+' • MARK 4360';
+ $('tools').innerHTML=(location.protocol==='file:'?'':'<a href="../">All labs</a>')+(start||end?'':btn('_reset','Restart','topbtn'));
+ const steps=['Brief',...lab.stages,'Record'];
+ let rail='<div class="rail"><div class="stamp">'+icon(key)+'</div><small class="eyebrow">Class '+esc(lab.module)+' &nbsp; / &nbsp; '+lab.minutes+' min</small><h1>'+idTitle(lab.title)+'</h1><p>'+esc(lab.scenario)+'</p><ol>'+steps.map((x,i)=>'<li '+(i===s.step+1?'aria-current="step"':(i<s.step+1?'class="done"':''))+'><span>'+(i<s.step+1?'✓':(i===0?'•':i===steps.length-1?'•':String(i).padStart(2,'0')))+'</span>'+esc(x)+'</li>').join('')+'</ol></div>';
+ let inner;
+ if(start)inner=heading(esc(lab.hook),esc(lab.intro))+'<section class="paper"><div class="eyebrow">First, by hand &nbsp; / &nbsp; 60 seconds</div><h3>'+esc(lab.predict)+'</h3><p>Work without AI. Use the back of your sheet for sketches and longer answers. Then compare answers with your Quizlet Live team. Pick one person to operate the device and a different person to challenge the decision.</p></section>'+
+ '<p>Use fictional details only. Save your first answer for the debrief. Decisions stay on this device. Restart to clear this case.</p>'+actions(btn('_start','Begin the case &nbsp; →'),btn('_sheet','Print blank worksheet','secondary'));
+ else if(end)inner=heading('Your decision record','Compare this run with the prediction on your paper. Keep a copy before you restart.')+
+ '<div class="record">'+lab.report(s).map(([k,v])=>'<div><b>'+esc(k)+'</b><span>'+esc(v)+'</span></div>').join('')+'</div>'+note('<strong>Back to your blog</strong><br>'+esc(lab.debrief))+
+ actions(btn('_print','Print / Save PDF'),btn('_reset','Play again','secondary'));
+ else inner=lab.view(s);
+ $('app').innerHTML='<div class="workspace">'+rail+'<div class="work"><div class="activity"><span>'+(end?'RECORD':start?'TEAM BRIEF':'STAGE '+(s.step+1)+' / '+lab.stages.length+' &nbsp; · &nbsp; '+esc(lab.stages[s.step]))+'</span><span>Fictional case</span></div><form id="form" novalidate autocomplete="off">'+inner+'</form><p class="autosave">'+(persist?'Local practice · Instructor reviews your reasoning':'Storage unavailable · Keep this tab open')+'</p>'+(start?'':btn('_sheet','Print blank worksheet','quiet'))+'</div></div>';
+ const form=$('form');form.onsubmit=e=>e.preventDefault();
+ for(const el of form.elements)if(el.name&&Object.hasOwn(draft,el.name))el.value=draft[el.name];
+ form.oninput=form.onchange=()=>{draft=Object.fromEntries(new FormData(form));save();};focusTop();
+}
+function sheetMarkup(k,L){
+ const a=prompts[k];return '<article class="handout"><div class="handhead"><b>UTRGV &nbsp; / &nbsp; MARK 4360 &nbsp; / &nbsp; 2027</b><span>CLASS '+esc(L.module)+' &nbsp; / &nbsp; '+L.minutes+' MIN</span></div><h2>'+idTitle(L.title)+'</h2><div class="wname">Name ___________________________________ &nbsp; Team _______________ &nbsp; Date _____________</div><p><b>'+esc(L.scenario)+'</b> · Fictional case. Write by hand without AI. Keep your first answer visible. Use the back for sketches and longer answers.</p>'+[L.predict,...a,L.debrief].map((v,i)=>'<div class="wq"><b>'+(i+1)+'. '+esc(v)+'</b>'+lines([3,4,4,4,3][i])+'</div>').join('')+'<div class="wtail">Bring your evidence to the discussion. &nbsp; / &nbsp; Alex Garrido &nbsp; · &nbsp; Social Media &amp; eMarketing</div></article>';
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(!b||!key)return;
+ const id=b.dataset.id;
+ if(id==='_sheet'){$('handouts').innerHTML=sheetMarkup(key,lab);document.body.classList.add('sheet');window.print();return}
+ if(id==='_print'){document.body.classList.remove('sheet');window.print();return}
+ if(id==='_reset'){if(!confirm('Clear this case on this device? Save a PDF first if you want to keep this run.'))return;
+ s={...lab.init(),step:-1};draft={};delete memory[key];try{localStorage.removeItem(storage(key))}catch{}draw();return}
+ const oldStep=s.step,y=window.scrollY;
+ if(id==='_start')s.step=0;else{
+ const copy=JSON.parse(JSON.stringify(s)),v=Object.fromEntries(new FormData($('form')));
+ const err=lab.act(copy,id,v);
+ if(typeof err==='string'&&err){
+ $('err')?.remove();let el=document.createElement('div');el.id='err';el.setAttribute('role','alert');el.className='note warn';el.tabIndex=-1;el.textContent=err;
+ (b.closest('.actions,.grid')||b).before(el);el.focus();return}
+ s=copy;
+ }
+ draft={};save();draw();
+ if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
+});
+window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));
+
+route();
+</script></body></html>
