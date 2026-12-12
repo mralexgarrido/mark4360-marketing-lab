@@ -115,7 +115,7 @@ if(Object.hasOwn(cases,fragment))location.replace('./'+cases[fragment][0]+'/');
 function updateProgress(){
  for(const [id,[folder,n,minutes]] of Object.entries(cases)){
   try{const progress=JSON.parse(localStorage.getItem('marketing4360.v1.'+id));
-  document.getElementById('status-'+id).textContent=progress&&progress.step>=0&&progress.step<=n?(progress.step===n?'Open record':'Resume case'):minutes+' min';}catch{}
+  document.getElementById('status-'+id).textContent=progress&&(progress.step>0||Object.keys(progress._draft||{}).length||progress.picked?.length)&&progress.step<=n?(progress.step===n?'Open record':'Resume case'):minutes+' min';}catch{}
  }
 }
 window.addEventListener('pageshow', updateProgress);

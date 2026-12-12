@@ -293,6 +293,7 @@ const idTitle=t=>esc(t.replace(/^The /,''));
 function route(){
  key=Object.keys(labs)[0];
  lab=labs[key];s=read(key)||{...lab.init(),step:-1};
+ if(s.step===0 && !Object.keys(s._draft||{}).length && Object.keys(s).every(k=>k==='step'||k==='_draft'||JSON.stringify(s[k])===JSON.stringify(lab.init()[k])))s.step=-1;
  draft=s._draft||{};delete s._draft;draw()
 }
 function focusTop(){window.scrollTo(0,0);$('app').focus({preventScroll:true})}
@@ -323,8 +324,22 @@ document.addEventListener('click',e=>{
  const id=b.dataset.id;
  if(id==='_sheet'){$('handouts').innerHTML=sheetMarkup(key,lab);document.body.classList.add('sheet');window.print();return}
  if(id==='_print'){document.body.classList.remove('sheet');window.print();return}
- if(id==='_reset'){if(!confirm('Clear this case on this device? Save a PDF first if you want to keep this run.'))return;
- s={...lab.init(),step:-1};draft={};delete memory[key];try{localStorage.removeItem(storage(key))}catch{}draw();return}
+ if(id==='_reset'){
+  $('clearDialog')?.remove();
+  const dialog=document.createElement('section');
+  dialog.id='clearDialog';dialog.setAttribute('role','region');dialog.setAttribute('aria-labelledby','clearTitle');dialog.className='note warn';
+  dialog.innerHTML='<h3 id="clearTitle">Start this case again?</h3><p>This will clear this run on this device. Your other cases will stay saved.</p>'+actions(btn('_cancel','Keep working','secondary'),btn('_clear','Clear this run'));
+  $('form').before(dialog);$('form').inert=true;b.setAttribute('data-return','yes');
+  dialog.querySelector('button').focus();dialog.scrollIntoView({block:'center'});return
+ }
+ if(id==='_cancel'){
+  $('clearDialog')?.remove();$('form').inert=false;
+  const source=document.querySelector('[data-return]');
+  if(source){source.removeAttribute('data-return');source.focus()}return
+ }
+ if(id==='_clear'){
+  s={...lab.init(),step:-1};draft={};delete memory[key];try{localStorage.removeItem(storage(key))}catch{}draw();return
+ }
  const oldStep=s.step,y=window.scrollY;
  if(id==='_start')s.step=0;else{
  const copy=JSON.parse(JSON.stringify(s)),v=Object.fromEntries(new FormData($('form')));
@@ -334,9 +349,10 @@ document.addEventListener('click',e=>{
  (b.closest('.actions,.grid')||b).before(el);el.focus();return}
  s=copy;
  }
- draft={};save();draw();
+ draft={};if(id!=='_start')save();draw();
  if(oldStep===s.step){const next=[...document.querySelectorAll('[data-id]')].find(a=>a.dataset.id===id); if(next){window.scrollTo(0,y);next.focus({preventScroll:true});if(next.getBoundingClientRect().bottom>innerHeight||next.getBoundingClientRect().top<0) next.scrollIntoView({block:'center'})}}
 });
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&$('clearDialog'))$('clearDialog').querySelector('button').click()});
 window.addEventListener('afterprint',()=>document.body.classList.remove('sheet'));
 
 route();
